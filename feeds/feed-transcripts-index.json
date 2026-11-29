@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-11-28T03:39:07.956734+00:00",
+  "generated_at": "2026-11-29T02:44:49.967330+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "e91779a7-98bd-43c7-809a-531671eec8ca",
+      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Are-Small-Cap-Investors-Really-Trading-the-10-Year-Treasury-e3t4jh8",
+      "channel": "The Acquirers Podcast",
+      "title": "Are Small-Cap Investors Really Trading the 10-Year Treasury?",
+      "pub_date": "2026-11-28T08:00:00+00:00",
+      "transcript_path": "feeds/transcripts/6d1020bd07c359507aa34734.txt",
+      "transcript_chars": 138804,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-11-29T02:44:49.967330+00:00",
+      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
+      "expires_at": "2026-12-13T02:44:49.967330+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_e91b280a-b9b3-42b4-b3dc-8a8e7577f764",
+      "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "channel": "Latent Space",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "pub_date": "2026-11-28T03:45:59+00:00",
+      "transcript_path": "feeds/transcripts/7f7cea246dd30364b559ed98.txt",
+      "transcript_chars": 50447,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-11-29T02:44:49.967330+00:00",
+      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
+      "expires_at": "2026-12-13T02:44:49.967330+00:00"
+    },
     {
       "guid": "urn:latent-space:post:pod_ep_01a21efa-24c7-769b-afbe-cd7e135e4e85",
       "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
@@ -12,8 +38,8 @@
       "transcript_chars": 11102,
       "transcript_source": "episode_page",
       "cached_at": "2026-11-28T03:39:07.956734+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
+      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
+      "expires_at": "2026-12-13T02:44:49.967330+00:00"
     },
     {
       "guid": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
@@ -25,8 +51,8 @@
       "transcript_chars": 95042,
       "transcript_source": "episode_page",
       "cached_at": "2026-11-28T03:39:07.956734+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
+      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
+      "expires_at": "2026-12-13T02:44:49.967330+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_da868ce2-6565-4f67-8686-e33c78bee319",
@@ -38,8 +64,8 @@
       "transcript_chars": 105321,
       "transcript_source": "episode_page",
       "cached_at": "2026-11-27T03:52:43.248257+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
+      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
+      "expires_at": "2026-12-13T02:44:49.967330+00:00"
     },
     {
       "guid": "599689bd-5861-4aa4-b77d-50861d215447",
@@ -51,8 +77,8 @@
       "transcript_chars": 139733,
       "transcript_source": "episode_page",
       "cached_at": "2026-11-27T03:52:43.248257+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
+      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
+      "expires_at": "2026-12-13T02:44:49.967330+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a214b9-5541-758c-b9a3-1d85f48144ff",
@@ -469,58 +495,6 @@
       "cached_at": "2026-11-14T01:54:53.916881+00:00",
       "last_seen_at": "2026-11-16T01:29:40.319096+00:00",
       "expires_at": "2026-11-30T01:29:40.319096+00:00"
-    },
-    {
-      "guid": "7635e168-3d26-41b5-9290-317814f4f9bc",
-      "link": "https://tedseides.libsyn.com/wtt-you-cant-see-everything",
-      "channel": "Capital Allocators",
-      "title": "WTT: You Can't See Everything",
-      "pub_date": "2026-11-12T09:00:00+00:00",
-      "transcript_path": "feeds/transcripts/816a6a7c2f0e5be4716baf1a.txt",
-      "transcript_chars": 2317,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-13T02:17:24.141858+00:00",
-      "last_seen_at": "2026-11-15T01:26:44.176629+00:00",
-      "expires_at": "2026-11-29T01:26:44.176629+00:00"
-    },
-    {
-      "guid": "04ee8255-2880-47dc-ad97-636aa23b6e85",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/The-Quality-Growth-Playbook-for-Biotech--David-Ferreiro-e3s7ick",
-      "channel": "The Acquirers Podcast",
-      "title": "The Quality Growth Playbook for Biotech | David Ferreiro",
-      "pub_date": "2026-11-12T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/db6d93807581d5471176fd39.txt",
-      "transcript_chars": 141665,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-13T02:17:24.141858+00:00",
-      "last_seen_at": "2026-11-15T01:26:44.176629+00:00",
-      "expires_at": "2026-11-29T01:26:44.176629+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_abc084f4-e464-450c-ad72-066cf5d3dfef",
-      "link": "https://latent.space/p/ainews-d-day-decision-models-day/",
-      "channel": "Latent Space",
-      "title": "[AINews] D-Day (Decision Models Day)",
-      "pub_date": "2026-11-12T05:26:54+00:00",
-      "transcript_path": "feeds/transcripts/249ff32e73756b243a5f55d6.txt",
-      "transcript_chars": 47478,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-13T02:17:24.141858+00:00",
-      "last_seen_at": "2026-11-15T01:26:44.176629+00:00",
-      "expires_at": "2026-11-29T01:26:44.176629+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_b31597d9-ad6f-469e-a051-d723be8fd562",
-      "link": "https://latent.space/p/jev-revolution/",
-      "channel": "Latent Space",
-      "title": "The Jev Revolution: What Engineers Are Already Building with System One Models",
-      "pub_date": "2026-11-12T05:08:20+00:00",
-      "transcript_path": "feeds/transcripts/6cb286e5a73190a2a5b86d01.txt",
-      "transcript_chars": 14984,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-13T02:17:24.141858+00:00",
-      "last_seen_at": "2026-11-15T01:26:44.176629+00:00",
-      "expires_at": "2026-11-29T01:26:44.176629+00:00"
     }
   ]
 }
