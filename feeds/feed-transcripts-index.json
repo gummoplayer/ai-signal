@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-11-30T03:03:06.054888+00:00",
+  "generated_at": "2026-12-01T10:18:31.978097+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_8da8445d-b062-46c5-a47f-a4e13791a7e5",
+      "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "channel": "Latent Space",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "pub_date": "2026-11-30T22:02:40+00:00",
+      "transcript_path": "feeds/transcripts/4bf8229f60c6d83870b276dd.txt",
+      "transcript_chars": 55019,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-01T10:18:31.978097+00:00",
+      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
+      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "channel": "Lenny's Podcast",
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "pub_date": "2026-11-30T16:02:00+00:00",
+      "transcript_path": "feeds/transcripts/45bdf89d8190a2a957f029ac.txt",
+      "transcript_chars": 8538,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-01T10:18:31.978097+00:00",
+      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
+      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_7819bd11-b807-4401-9c3e-c7f4ed11a304",
+      "link": "https://latent.space/p/canva/",
+      "channel": "Latent Space",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "pub_date": "2026-11-30T15:00:00+00:00",
+      "transcript_path": "feeds/transcripts/81cbc94d2fb14477f9e7fedd.txt",
+      "transcript_chars": 17457,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-01T10:18:31.978097+00:00",
+      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
+      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "link": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "channel": "Lenny's Podcast",
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "pub_date": "2026-11-30T13:04:13+00:00",
+      "transcript_path": "feeds/transcripts/12b0c515fe404e0724d215bf.txt",
+      "transcript_chars": 5243,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-01T10:18:31.978097+00:00",
+      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
+      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+    },
     {
       "guid": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
       "link": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
@@ -12,8 +64,8 @@
       "transcript_chars": 5814,
       "transcript_source": "episode_page",
       "cached_at": "2026-11-30T03:03:06.054888+00:00",
-      "last_seen_at": "2026-11-30T03:03:06.054888+00:00",
-      "expires_at": "2026-12-14T03:03:06.054888+00:00"
+      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
+      "expires_at": "2026-12-15T10:18:31.978097+00:00"
     },
     {
       "guid": "e91779a7-98bd-43c7-809a-531671eec8ca",
@@ -443,32 +495,6 @@
       "cached_at": "2026-11-16T01:29:40.319096+00:00",
       "last_seen_at": "2026-11-18T03:15:00.710983+00:00",
       "expires_at": "2026-12-02T03:15:00.710983+00:00"
-    },
-    {
-      "guid": "715c6076-ade8-4ce9-a04a-9f6ff983b8ad",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Is-AI-Killing-Adobe--We-Discuss-e3sbv2s",
-      "channel": "The Acquirers Podcast",
-      "title": "Is AI Killing Adobe? We Discuss",
-      "pub_date": "2026-11-14T20:00:00+00:00",
-      "transcript_path": "feeds/transcripts/fce57a1d03c707436b98b251.txt",
-      "transcript_chars": 140659,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-15T01:26:44.176629+00:00",
-      "last_seen_at": "2026-11-17T04:15:33.171682+00:00",
-      "expires_at": "2026-12-01T04:15:33.171682+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_5ecf266a-aa1c-4b9a-bcec-3c52bcc9ca63",
-      "link": "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
-      "channel": "Latent Space",
-      "title": "[AINews] The No AI Slop Manifesto",
-      "pub_date": "2026-11-14T08:31:02+00:00",
-      "transcript_path": "feeds/transcripts/ae11a4e7671f3159f8f056d4.txt",
-      "transcript_chars": 32962,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-15T01:26:44.176629+00:00",
-      "last_seen_at": "2026-11-17T04:15:33.171682+00:00",
-      "expires_at": "2026-12-01T04:15:33.171682+00:00"
     }
   ]
 }
