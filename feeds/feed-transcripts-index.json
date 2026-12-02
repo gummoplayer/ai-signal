@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-01T10:18:31.978097+00:00",
+  "generated_at": "2026-12-02T17:08:05.064765+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
+      "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "channel": "Latent Space",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "pub_date": "2026-12-02T00:02:51+00:00",
+      "transcript_path": "feeds/transcripts/847d588a5c2f0b6fde9358ab.txt",
+      "transcript_chars": 47659,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-02T17:08:05.064765+00:00",
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+    },
+    {
+      "guid": "https://lexfridman.com/?p=7841",
+      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "channel": "Lex Fridman",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "pub_date": "2026-12-01T22:43:29+00:00",
+      "transcript_path": "feeds/transcripts/8d4d2380e46d05a8b90cecfb.txt",
+      "transcript_chars": 248614,
+      "transcript_source": "description_transcript_link",
+      "cached_at": "2026-12-02T17:08:05.064765+00:00",
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728",
+      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "channel": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "pub_date": "2026-12-01T20:18:12+00:00",
+      "transcript_path": "feeds/transcripts/9bd85ea7e0ba27fb2315555a.txt",
+      "transcript_chars": 10861,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-02T17:08:05.064765+00:00",
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "link": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "channel": "Lenny's Podcast",
+      "title": "Be brief. Be brilliant. Be gone.",
+      "pub_date": "2026-12-01T14:03:50+00:00",
+      "transcript_path": "feeds/transcripts/23d8ff57bc899881519d4540.txt",
+      "transcript_chars": 20608,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-02T17:08:05.064765+00:00",
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_8da8445d-b062-46c5-a47f-a4e13791a7e5",
       "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
@@ -12,8 +64,8 @@
       "transcript_chars": 55019,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
-      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
@@ -25,8 +77,8 @@
       "transcript_chars": 8538,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
-      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_7819bd11-b807-4401-9c3e-c7f4ed11a304",
@@ -38,8 +90,8 @@
       "transcript_chars": 17457,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
-      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
@@ -51,8 +103,8 @@
       "transcript_chars": 5243,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
-      "expires_at": "2026-12-15T10:18:31.978097+00:00"
+      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
+      "expires_at": "2026-12-16T17:08:05.064765+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
@@ -482,19 +534,6 @@
       "cached_at": "2026-11-17T04:15:33.171682+00:00",
       "last_seen_at": "2026-11-19T02:53:18.494739+00:00",
       "expires_at": "2026-12-03T02:53:18.494739+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
-      "link": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
-      "channel": "Lenny's Podcast",
-      "title": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
-      "pub_date": "2026-11-15T13:31:28+00:00",
-      "transcript_path": "feeds/transcripts/2cb536929d3a0ac8eed9dd19.txt",
-      "transcript_chars": 4787,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-16T01:29:40.319096+00:00",
-      "last_seen_at": "2026-11-18T03:15:00.710983+00:00",
-      "expires_at": "2026-12-02T03:15:00.710983+00:00"
     }
   ]
 }
