@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-02T17:08:05.064765+00:00",
+  "generated_at": "2026-12-03T21:16:04.202707+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
+      "link": "https://deepmind.com/podcast",
+      "channel": "Google DeepMind Podcast",
+      "title": "Reading between the data: AI & economic growth",
+      "pub_date": "2026-12-03T18:24:11+00:00",
+      "transcript_path": "feeds/transcripts/1a2512f4e0aa1ff17fb6113a.txt",
+      "transcript_chars": 18629,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-03T21:16:04.202707+00:00",
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
+    },
+    {
+      "guid": "68ef2416-f61b-46c7-a13d-448debd67b6f",
+      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/What-Counts-as-an-AI-Stock--Ted-Wagenknecht-on-the-Goldman-Sachs-AI-Index-e3te42m",
+      "channel": "The Acquirers Podcast",
+      "title": "What Counts as an AI Stock? Ted Wagenknecht on the Goldman Sachs AI Index",
+      "pub_date": "2026-12-03T08:00:00+00:00",
+      "transcript_path": "feeds/transcripts/19833f98787c6c4752081525.txt",
+      "transcript_chars": 138840,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-03T21:16:04.202707+00:00",
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
+      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "channel": "Latent Space",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "pub_date": "2026-12-03T06:03:43+00:00",
+      "transcript_path": "feeds/transcripts/2b41b157148d89f5513586e0.txt",
+      "transcript_chars": 59420,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-03T21:16:04.202707+00:00",
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
+      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "channel": "Latent Space",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "pub_date": "2026-12-03T02:15:24+00:00",
+      "transcript_path": "feeds/transcripts/f3bbe80df47d8e8c03843108.txt",
+      "transcript_chars": 103854,
+      "transcript_source": "episode_transcript_link",
+      "cached_at": "2026-12-03T21:16:04.202707+00:00",
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
+    },
+    {
+      "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "channel": "Dwarkesh Patel",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "pub_date": "2026-12-02T19:23:03+00:00",
+      "transcript_path": "feeds/transcripts/dc13d64124670547901d2b3c.txt",
+      "transcript_chars": 26333,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-03T21:16:04.202707+00:00",
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
       "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
@@ -12,8 +77,8 @@
       "transcript_chars": 47659,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7841",
@@ -25,8 +90,8 @@
       "transcript_chars": 248614,
       "transcript_source": "description_transcript_link",
       "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728",
@@ -38,8 +103,8 @@
       "transcript_chars": 10861,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
@@ -51,8 +116,8 @@
       "transcript_chars": 20608,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_8da8445d-b062-46c5-a47f-a4e13791a7e5",
@@ -64,8 +129,8 @@
       "transcript_chars": 55019,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
+      "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
+      "expires_at": "2026-12-17T21:16:04.202707+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
@@ -495,45 +560,6 @@
       "cached_at": "2026-11-18T03:15:00.710983+00:00",
       "last_seen_at": "2026-11-20T02:46:05.112167+00:00",
       "expires_at": "2026-12-04T02:46:05.112167+00:00"
-    },
-    {
-      "guid": "https://www.dwarkesh.com/p/paul-christiano-2",
-      "link": "https://www.dwarkesh.com/p/paul-christiano-2",
-      "channel": "Dwarkesh Patel",
-      "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
-      "pub_date": "2026-11-16T17:46:28+00:00",
-      "transcript_path": "feeds/transcripts/4f8606e2e45605134d7b88cc.txt",
-      "transcript_chars": 114622,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-17T04:15:33.171682+00:00",
-      "last_seen_at": "2026-11-19T02:53:18.494739+00:00",
-      "expires_at": "2026-12-03T02:53:18.494739+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight",
-      "channel": "Lenny's Podcast",
-      "title": "🎙️ How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS",
-      "pub_date": "2026-11-16T16:02:55+00:00",
-      "transcript_path": "feeds/transcripts/920440d32ea92ba5440e2105.txt",
-      "transcript_chars": 12767,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-17T04:15:33.171682+00:00",
-      "last_seen_at": "2026-11-19T02:53:18.494739+00:00",
-      "expires_at": "2026-12-03T02:53:18.494739+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo",
-      "link": "https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo",
-      "channel": "Lenny's Podcast",
-      "title": "How I fight token fraud as a solo founder",
-      "pub_date": "2026-11-16T13:04:09+00:00",
-      "transcript_path": "feeds/transcripts/80e6180735acda818bd93571.txt",
-      "transcript_chars": 4873,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-17T04:15:33.171682+00:00",
-      "last_seen_at": "2026-11-19T02:53:18.494739+00:00",
-      "expires_at": "2026-12-03T02:53:18.494739+00:00"
     }
   ]
 }
