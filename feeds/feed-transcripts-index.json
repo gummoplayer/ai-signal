@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-04T10:52:20.865335+00:00",
+  "generated_at": "2026-12-05T03:14:14.873404+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
+      "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "channel": "Latent Space",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "pub_date": "2026-12-05T02:53:58+00:00",
+      "transcript_path": "feeds/transcripts/c61cb3def1e339ef00b07013.txt",
+      "transcript_chars": 48042,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-05T03:14:14.873404+00:00",
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "channel": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "pub_date": "2026-12-04T19:48:56+00:00",
+      "transcript_path": "feeds/transcripts/b50c08690bf44a70da3ba3e7.txt",
+      "transcript_chars": 117797,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-05T03:14:14.873404+00:00",
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_fcc20518-eac9-4dc4-adce-9fbb651c1af9",
       "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
@@ -12,8 +38,8 @@
       "transcript_chars": 47366,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a23f3d-c179-7886-a294-334b61bfce00",
@@ -25,8 +51,8 @@
       "transcript_chars": 12650,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
@@ -38,8 +64,8 @@
       "transcript_chars": 18629,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "68ef2416-f61b-46c7-a13d-448debd67b6f",
@@ -51,8 +77,8 @@
       "transcript_chars": 138840,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
@@ -64,8 +90,8 @@
       "transcript_chars": 59420,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
@@ -77,8 +103,8 @@
       "transcript_chars": 103854,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -90,8 +116,8 @@
       "transcript_chars": 26333,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
+      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
+      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
@@ -534,19 +560,6 @@
       "cached_at": "2026-11-20T02:46:05.112167+00:00",
       "last_seen_at": "2026-11-22T01:49:37.306870+00:00",
       "expires_at": "2026-12-06T01:49:37.306870+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_8e49a725-4572-4981-9894-4fbf63aed272",
-      "link": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
-      "channel": "Latent Space",
-      "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-      "pub_date": "2026-11-18T10:19:04+00:00",
-      "transcript_path": "feeds/transcripts/3ff6a6b148c99aa33b6e17ff.txt",
-      "transcript_chars": 18749,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-19T02:53:18.494739+00:00",
-      "last_seen_at": "2026-11-21T02:56:05.730486+00:00",
-      "expires_at": "2026-12-05T02:56:05.730486+00:00"
     }
   ]
 }
