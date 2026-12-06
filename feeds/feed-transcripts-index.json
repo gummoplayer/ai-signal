@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-05T03:14:14.873404+00:00",
+  "generated_at": "2026-12-06T02:53:44.966902+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "9d71af89-cfc7-4bb8-aa1d-d0e1f4440702",
+      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Did-Your-Investment-Actually-Make-Money--Buffetts-Hamburger-Test-e3tee93",
+      "channel": "The Acquirers Podcast",
+      "title": "Did Your Investment Actually Make Money? Buffett’s Hamburger Test",
+      "pub_date": "2026-12-05T08:00:00+00:00",
+      "transcript_path": "feeds/transcripts/798bbf971cec073e591db561.txt",
+      "transcript_chars": 137942,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-06T02:53:44.966902+00:00",
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
       "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
@@ -12,8 +25,8 @@
       "transcript_chars": 48042,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-05T03:14:14.873404+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
@@ -25,8 +38,8 @@
       "transcript_chars": 117797,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-05T03:14:14.873404+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_fcc20518-eac9-4dc4-adce-9fbb651c1af9",
@@ -38,8 +51,8 @@
       "transcript_chars": 47366,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a23f3d-c179-7886-a294-334b61bfce00",
@@ -51,8 +64,8 @@
       "transcript_chars": 12650,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
@@ -64,8 +77,8 @@
       "transcript_chars": 18629,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "68ef2416-f61b-46c7-a13d-448debd67b6f",
@@ -77,8 +90,8 @@
       "transcript_chars": 138840,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
@@ -90,8 +103,8 @@
       "transcript_chars": 59420,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
+      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
+      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
@@ -495,71 +508,6 @@
       "cached_at": "2026-11-21T02:56:05.730486+00:00",
       "last_seen_at": "2026-11-23T02:05:21.512721+00:00",
       "expires_at": "2026-12-07T02:05:21.512721+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_adb58093-ae09-4b6c-ac6b-d68770c16945",
-      "link": "https://latent.space/p/linear-scaling/",
-      "channel": "Latent Space",
-      "title": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
-      "pub_date": "2026-11-19T23:58:21+00:00",
-      "transcript_path": "feeds/transcripts/698cd6770d2bae0f28a45931.txt",
-      "transcript_chars": 106917,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-20T02:46:05.112167+00:00",
-      "last_seen_at": "2026-11-22T01:49:37.306870+00:00",
-      "expires_at": "2026-12-06T01:49:37.306870+00:00"
-    },
-    {
-      "guid": "373a06ea-f8c5-4e17-bb27-c0f37d531f96",
-      "link": "https://deepmind.com/podcast",
-      "channel": "Google DeepMind Podcast",
-      "title": "Gemini and the path to AGI with Koray Kavukcuoglu",
-      "pub_date": "2026-11-19T19:46:40+00:00",
-      "transcript_path": "feeds/transcripts/bec457a79479eccb9e19f9fd.txt",
-      "transcript_chars": 18629,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-20T02:46:05.112167+00:00",
-      "last_seen_at": "2026-11-22T01:49:37.306870+00:00",
-      "expires_at": "2026-12-06T01:49:37.306870+00:00"
-    },
-    {
-      "guid": "70598c92-fb0f-462d-b4be-bbb80957384e",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/AI-Spending--Market-Risk-Capex--Valuations--Returns--Dan-Rasmussen-e3skoq1",
-      "channel": "The Acquirers Podcast",
-      "title": "AI Spending & Market Risk: Capex, Valuations & Returns | Dan Rasmussen",
-      "pub_date": "2026-11-19T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/694056765ccd20064f71bc0b.txt",
-      "transcript_chars": 140672,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-20T02:46:05.112167+00:00",
-      "last_seen_at": "2026-11-22T01:49:37.306870+00:00",
-      "expires_at": "2026-12-06T01:49:37.306870+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_16b7c005-6ab8-4b06-8b1e-8f29a24d706e",
-      "link": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/",
-      "channel": "Latent Space",
-      "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-      "pub_date": "2026-11-19T07:07:43+00:00",
-      "transcript_path": "feeds/transcripts/014f0ef001c06aca6c65bf05.txt",
-      "transcript_chars": 18131,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-20T02:46:05.112167+00:00",
-      "last_seen_at": "2026-11-22T01:49:37.306870+00:00",
-      "expires_at": "2026-12-06T01:49:37.306870+00:00"
-    },
-    {
-      "guid": "https://lexfridman.com/?p=7826",
-      "link": "https://lexfridman.com/larry-lawton/?utm_source=rss&utm_medium=rss&utm_campaign=larry-lawton",
-      "channel": "Lex Fridman",
-      "title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
-      "pub_date": "2026-11-19T04:37:34+00:00",
-      "transcript_path": "feeds/transcripts/66b7ced1602795923014d915.txt",
-      "transcript_chars": 209114,
-      "transcript_source": "description_transcript_link",
-      "cached_at": "2026-11-20T02:46:05.112167+00:00",
-      "last_seen_at": "2026-11-22T01:49:37.306870+00:00",
-      "expires_at": "2026-12-06T01:49:37.306870+00:00"
     }
   ]
 }
