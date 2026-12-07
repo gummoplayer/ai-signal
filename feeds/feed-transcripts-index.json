@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-06T02:53:44.966902+00:00",
+  "generated_at": "2026-12-07T02:57:11.159141+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_cc264e4e-3f2e-4164-8a8c-aa104394122d",
+      "link": "https://latent.space/p/aisys/",
+      "channel": "Latent Space",
+      "title": "The Case for AI Systems Engineering",
+      "pub_date": "2026-12-06T21:52:58+00:00",
+      "transcript_path": "feeds/transcripts/548e685319a563ccf292f1fc.txt",
+      "transcript_chars": 19052,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-07T02:57:11.159141+00:00",
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "channel": "Lenny's Podcast",
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "pub_date": "2026-12-06T13:31:28+00:00",
+      "transcript_path": "feeds/transcripts/3582c9bd5b5c002953cded3c.txt",
+      "transcript_chars": 5460,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-07T02:57:11.159141+00:00",
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
+      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "channel": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "pub_date": "2026-12-06T05:37:01+00:00",
+      "transcript_path": "feeds/transcripts/6858af9c72b7d9abec2df92f.txt",
+      "transcript_chars": 14213,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-07T02:57:11.159141+00:00",
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+    },
     {
       "guid": "9d71af89-cfc7-4bb8-aa1d-d0e1f4440702",
       "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Did-Your-Investment-Actually-Make-Money--Buffetts-Hamburger-Test-e3tee93",
@@ -12,8 +51,8 @@
       "transcript_chars": 137942,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-06T02:53:44.966902+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
@@ -25,8 +64,8 @@
       "transcript_chars": 48042,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-05T03:14:14.873404+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
@@ -38,8 +77,8 @@
       "transcript_chars": 117797,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-05T03:14:14.873404+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_fcc20518-eac9-4dc4-adce-9fbb651c1af9",
@@ -51,8 +90,8 @@
       "transcript_chars": 47366,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a23f3d-c179-7886-a294-334b61bfce00",
@@ -64,8 +103,8 @@
       "transcript_chars": 12650,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
+      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
+      "expires_at": "2026-12-21T02:57:11.159141+00:00"
     },
     {
       "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
@@ -469,45 +508,6 @@
       "cached_at": "2026-11-22T01:49:37.306870+00:00",
       "last_seen_at": "2026-11-24T05:41:16.747592+00:00",
       "expires_at": "2026-12-08T05:41:16.747592+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_3976c9e6-ac0c-4bf2-92c8-c83510a92539",
-      "link": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-      "channel": "Latent Space",
-      "title": "[AINews] Riemann Hypothesis proved...twice independently",
-      "pub_date": "2026-11-21T05:02:13+00:00",
-      "transcript_path": "feeds/transcripts/69b274efa631831c26432405.txt",
-      "transcript_chars": 47795,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-22T01:49:37.306870+00:00",
-      "last_seen_at": "2026-11-23T02:05:21.512721+00:00",
-      "expires_at": "2026-12-07T02:05:21.512721+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_0e68157c-dcc4-4cb1-b11a-0d563d6bcc86",
-      "link": "https://latent.space/p/formal-verification/",
-      "channel": "Latent Space",
-      "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-      "pub_date": "2026-11-20T21:18:41+00:00",
-      "transcript_path": "feeds/transcripts/793ec0b9a934d7e6bf93535f.txt",
-      "transcript_chars": 17481,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-21T02:56:05.730486+00:00",
-      "last_seen_at": "2026-11-23T02:05:21.512721+00:00",
-      "expires_at": "2026-12-07T02:05:21.512721+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_a954b2a3-7633-4f51-bdca-627a4cc7f380",
-      "link": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/",
-      "channel": "Latent Space",
-      "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "pub_date": "2026-11-20T07:12:24+00:00",
-      "transcript_path": "feeds/transcripts/6f357e87bcf7135d3c1b2650.txt",
-      "transcript_chars": 57351,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-21T02:56:05.730486+00:00",
-      "last_seen_at": "2026-11-23T02:05:21.512721+00:00",
-      "expires_at": "2026-12-07T02:05:21.512721+00:00"
     }
   ]
 }

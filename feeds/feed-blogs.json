@@ -17,26 +17,8 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "published": "2026-12-05T00:00:00+00:00",
       "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
-    },
-    {
-      "id": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "published": "2026-12-04T16:00:00+00:00",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
-    },
-    {
-      "id": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-06T02:53:34.354683+00:00"
+  "generated_at": "2026-12-07T02:56:57.212703+00:00"
 }

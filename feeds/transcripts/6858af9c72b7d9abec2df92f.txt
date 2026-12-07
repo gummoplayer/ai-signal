@@ -1,0 +1,237 @@
+NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026 — Latent Space Skip to content
+The AI Engineer publication
+Search ⌘ K
+Search Latent Space
+Filter by type
+Result type
+All None
+Articles Only ⓘ Essays and analysis from Latent Space.
+AI News Only ⓘ News briefings about AI models, tools, and research.
+Podcasts Only ⓘ Recorded conversations with AI builders and researchers.
+Community Only ⓘ Community pages and resources.
+People Only ⓘ Sourced wiki profiles of people working in AI.
+Organizations Only ⓘ Sourced wiki profiles of companies and organizations.
+Topics Only ⓘ Sourced wiki entries explaining AI topics and concepts.
+Writeups Only ⓘ Grounded explanations linked to original sources.
+Search mode ?
+Search tips
+Keyword matches words; semantic matches meaning and exact titles or names; hybrid combines both. In keyword mode, use quotation marks for exact phrases. Author matches published credits. Year applies to posts; wiki entries have no author or publication year. You can also use author:"Ada" or type:podcast in non-regex searches.
+Keyword Semantic Hybrid Regex
+Published Any year 2026 2025 2024 2023 2022 Author Reset filters
+Explore articles, conversations, and the wiki.
+Try a search: context engineering agents retrieval augmented generation
+Open full search
+Appearance Light Dark System
+Welcome back ⌄
+Signed in with Google Email & account Membership & billing View paid plans Sign out
+← The conversations Latent Space Podcast
+NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
+What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...
+Latent.Space
+Dec 5 · 90 min
+Listen to this conversation 90 min
+Read transcript Watch on YouTube
+What we’re reading from a year of recursive agents, self-distillation, and faster inference.
+At NeurIPS last year , we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. For NeurIPS in Sydney this year, we caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026.
+The team started with readership on alphaXiv, then asked researchers what the numbers had missed. For the conference program, browse alphaXiv’s NeurIPS 2026 paper index .
+We started with everyone’s picks. Rehaan chose Finetuning with Sampling , a fresh look at how far supervised fine-tuning can go. Lino picked LeJEPA for its approach to learning representations. Daniel picked Recursive Language Models , which lets a model inspect long inputs with code. swyx had the same pick. Vibhu chose MiMo-V2.6 for its multi-teacher distillation and the team’s public look at a large RL run.
+In this episode
+Recursive Language Models and long inputs
+Finetuning with Sampling and how to choose training examples
+Diffusion drafting in DFlash and load-aware verification in DSpark
+Looped transformers and when to stop reasoning
+DeepSeek-V4.1-Flash and smaller KV caches
+The Dead Salmons test for interpretability methods
+One-pass generation and continuous latent diffusion
+Fast-WAM’s towel-folding experiment
+OpenResearch for running and tracking experiments
+Paper highlights from the episode
+We went through alphaXiv’s list category by category and talked about what stood out. A few are highlighted below.
+Agents
+Daniel’s Recursive Language Models pick lets a model break up a long prompt and spend more compute on the hard parts. Recursive Language Models
+Post-training
+Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can go when expert examples are reshaped to be closer to what the model would produce on its own. Finetuning with Sampling
+Inference
+Rehaan pairs DFlash , which uses diffusion to draft tokens, with DSpark , which adjusts how much to verify as the server gets busy. DFlash · DSpark
+Architectures
+Rehaan singles out two looped-transformer papers. Fixed-Point Reasoners explores when to stop looping, and How Much Is One Recurrence Worth? asks how much capacity you gain by reusing a layer. Fixed-Point Reasoners · How Much Is One Recurrence Worth?
+Open models
+Sponsored Your sponsor ad here Reach the AI engineers building what comes next.
+Latent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.
+business@latent.space →
+Lino thought DeepSeek-V4.1-Flash deserved a major version bump, pointing to the causal encoder–decoder and the much smaller KV cache. DeepSeek-V4.1-Flash
+Interpretability and safety
+Lino’s Dead Salmons pick asks whether interpretability methods still find convincing patterns in an untrained network. Mind Viruses asks which ideas stick and spread when agents
+memory. The Dead Salmons of AI Interpretability · Mind Viruses
+Diffusion and flow
+swyx highlights Continuous Latent Diffusion Language Model for planning text in a continuous representation. Lino picks Generative Modeling via Drifting , which moves work into training so the generator can sample in one pass. Continuous Latent Diffusion Language Model · Generative Modeling via Drifting
+Robotics and world models
+Rehaan singles out π₀.₇ for transfer across robot tasks. Lino uses Fast-WAM ’s towel-folding experiment to explain why video helps during training even when the robot skips generating future frames while acting. π₀.₇ · Fast-WAM
+We close with what the team is building next for people who want to run and track their own experiments. OpenResearch
+From the pod and Paper Club
+We’ve covered a few of the same papers and benchmarks on the Latent Space pod and at Paper Club .
+On the pod. Recursive Language Models with coauthor Alex Zhang · Terminal-Bench with creators Alex Shaw and Mike Merrill · ARC-AGI-3 preview with ARC Prize’s Greg Kamradt
+At Paper Club. Recursive Language Models · Reinforcement Learning via Self-Distillation · Self-Distilled Reasoner in Everything Distillation · DeepSeek-V4 launch discussion
+Chapters
+00:00 Cold open
+00:22 Welcome, intros & 2026 top picks
+02:19 The paper deluge & Top 100 methodology
+14:30 Agents, Recursive Language Models & alphaXiv profiles
+21:52 Reasoning, self-distillation & Finetuning with Sampling
+37:59 Inference, kernel agents & diffusion drafters
+49:53 Architectures: looped transformers, mHC & Mamba-3
+54:25 Open models: DeepSeek-V4.1-Flash & Xiaomi MiMo-V2.6
+59:00 Interpretability & safety: Dead Salmons to Mind Viruses
+1:06:25 Diffusion & flow models: Cola DLM & Drifting
+1:12:03 Robotics & world models: π₀.₇, Fast-WAM & Dyna
+1:20:46 OpenResearch, Society of AI Scientists & wrap
+Thanks for reading
+Stay a little ahead of the curve.
+Fresh ideas, original reporting, and deep conversations in your inbox.
+to Latent Space
+Next up · London AI Engineer Europe 2027 February 17–19 · ExCeL London
+Europe's flagship technical AI conference returns for three days, bringing the world's leading AI labs, platforms and tools to Europe's builders.
+Get tickets
+Most popular
+Past 30 days All time
+1 How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco
+2 The War Against Slop and an Emerging Weapon to Fight it: Formal Verification
+3 The Jev Revolution: What Engineers Are Already Building with System One Models
+4 AI Ambition: ArtCraft Cloned Photoshop and Now Wants to "Rebuild Everything"
+5 Perplexity hits a $1B revenue run rate, up 4x in 2026
+1 The 2025 AI Engineer Reading List
+2 Taste is your moat — with Dylan Field, Figma
+3 The Rise of the AI Engineer
+4 o1 isn’t a chat model (and that’s the point)
+5 GPT-5 Hands-On: Welcome to the Stone Age
+Sponsored Your sponsor ad here Reach the AI engineers building what comes next.
+Latent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.
+business@latent.space →
+Keep exploring
+The archive
+Find more essays and conversations in the archive →
+By and for AI engineers. Original analysis, the podcast and the daily AI News briefing.
+Explore
+Articles AI News Podcasts YouTube The archive The wiki
+Community
+Community AI news The Latent Space community AI Engineer conferences
+to the newsletter Become a paid member About us
+Listen & follow
+Apple Podcasts Spotify YouTube X / Twitter RSS feeds Podcast RSS
+© 2026 Latent Space Meet us at
+Status Privacy Terms
+×
+The AI Engineer publication
+Conversations that move AI forward.
+Meet the people building it. Then go deeper.
+Get the newsletters ↓
+Mark Zuckerberg Meta Satya Nadella Microsoft Cat Wu Anthropic Boris Cherny Anthropic Diogo Almeida TypeSafe Jeff Dean Google George Hotz tiny corp Noam Brown OpenAI Katelyn Lesse Anthropic Dylan Patel SemiAnalysis Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z Explore ↗
+Guests and affiliations at the time of recording. ← →
+Join Latent Space.
+Sign in with Google, or get the newsletter by email.
+Choose your newsletters All newsletters
+Latent Space 2–3 times a week AI engineering insights and conversations. Browse samples ↗
+Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z
+× From the conversation
+OpenAI’s road to AGI
+A conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Claude Code’s next era
+Thariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Why this time is different
+Marc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.
+Read the story ↗ Watch episode ↗
+AI for Science 2–3 times a month How AI is changing scientific discovery. Browse samples ↗
+Mark Zuckerberg & Priscilla Chan Biohub · CZI Anima Anandkumar Caltech John Platt Google
+× From the conversation
+Can AI help cure all disease?
+Priscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Foundation models for physics
+Anima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.
+Read the story ↗ Watch episode ↗
+× From the conversation
+The AI scientist
+John Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.
+Read the story ↗ Watch episode ↗
+AINews Every weekday The day’s essential AI news. Browse samples ↗
+Read sample ↗ MCP Apps Read sample ↗ AI Combinator Read sample ↗ Kimi K2.5
+× From the briefing
+Apps arrive inside Claude
+Anthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.
+Read the issue ↗
+× From the briefing
+Sam Altman’s AI Combinator
+What Sam Altman’s town hall reveals about building startups in the age of AI.
+Read the issue ↗
+× From the briefing
+Kimi K2.5 raises the open-model bar
+Moonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.
+Read the issue ↗
+Loading Google sign-in…
+or
+by email
+Email address
+free
+Free. Change your preferences or un
+any time.
+Explore Latent Space Pro → Full weekday AINews by email. Support our work.
+Choose your newsletters All newsletters
+Latent Space 2–3 times a week AI engineering insights and conversations. Browse samples ↗
+Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z
+× From the conversation
+OpenAI’s road to AGI
+A conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Claude Code’s next era
+Thariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Why this time is different
+Marc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.
+Read the story ↗ Watch episode ↗
+AI for Science 2–3 times a month How AI is changing scientific discovery. Browse samples ↗
+Mark Zuckerberg & Priscilla Chan Biohub · CZI Anima Anandkumar Caltech John Platt Google
+× From the conversation
+Can AI help cure all disease?
+Priscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Foundation models for physics
+Anima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.
+Read the story ↗ Watch episode ↗
+× From the conversation
+The AI scientist
+John Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.
+Read the story ↗ Watch episode ↗
+AINews Every weekday The day’s essential AI news. Browse samples ↗
+Read sample ↗ MCP Apps Read sample ↗ AI Combinator Read sample ↗ Kimi K2.5
+× From the briefing
+Apps arrive inside Claude
+Anthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.
+Read the issue ↗
+× From the briefing
+Sam Altman’s AI Combinator
+What Sam Altman’s town hall reveals about building startups in the age of AI.
+Read the issue ↗
+× From the briefing
+Kimi K2.5 raises the open-model bar
+Moonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.
+Read the issue ↗
+Uncheck all to create an account without newsletter emails.
+Finish
+Email preferences
+to the newsletter Sign out
+Sign in to manage preferences Use a different email
+Help us reach your inbox.
+We recently moved email providers. Look for Latent Space in your inbox, Spam or Promotions. If we're in Spam, mark the message as “Not spam,” then move it to your inbox. This helps future emails reach you.
+Keep exploring
+Discover technical newsletters we recommend, then explore Latent Space membership. Both are optional.
+Discover newsletters View paid plans
+Continue reading
+Your newsletter choice is optional. How we use your account data .
