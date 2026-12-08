@@ -1,0 +1,168 @@
+AI Notkilleveryoneism Memes ⏸️ on X: "Holy shit. Even Ben Horowitz of a16z (!) is now "a little worried about how fast AI is moving."
+(He just lost a fortune in crypto.)
+"I've been thinking a lot about [slowing down] lately."
+"We are natural accelerationists, but this time thing is different."… / X
+Post
+Log in Sign up
+Post
+Log in Sign up
+AI Notkilleveryoneism Memes ⏸️ on X: "Holy shit. Even Ben Horowitz of a16z (!) is now "a little worried about how fast AI is moving."
+(He just lost a fortune in crypto.)
+"I've been thinking a lot about [slowing down] lately."
+"We are natural accelerationists, but this time thing is different."
+"The encryption thing is a canary in the coal mine on it."
+"Every technology, starting with fire, had an upside and a downside. But because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world."
+"If we first wreck the current system and don’t have time to put the new system in place, that seems bad."
+(For context, a16z has been arguably the #1 force in the world spending a fortune lobbying to kill AI safety regulation. a16z's Marc Andreessen said he was spending HALF of all of his time at Mar-A-Lago influencing Trump on AI policy - in other words, full regulatory capture. Full-speed accelerationism.)
+TRANSCRIPT
+Erik Torenberg: I’m curious what you think about… Dwarkesh [Patel] just released a proposal yesterday asking for the labs to release their models to the public before they’re training on them for RSI [recursive self-improvement]. And more broadly, I’m curious what you’re hoping for from a policy perspective that could help achieve the goals that you just laid out.
+Sam Altman: I’m not sure about this method. I certainly agree with the goal. The reason that we published our perplexity numbers was to try to get people to wake up to what’s happening here. And I think more than that, it’s going to feel like the scientific advancements, week by week, month by month, where people will really feel that. And in terms of the RSI dangers, having people use the models and test them and see what they’re capable of would help.
+But I am a natural-born tech accelerationist. So this is not an easy position for me to take, saying we don’t want it to go as fast as possible, or we want some cap and we don’t want to go beyond it. That is a regretful conclusion for me. But I much more care about people continuing to thrive and be in control of the future. And I don’t know what you guys think, but my confidence interval on “we push the button on full RSI and nothing goes wrong for people” is not super high.
+And so I think we are going to need common limits about how fast and how far that is allowed to go. That seems more important to me than just saying everybody gets to use the models before we use them for automated research. But I’m open-minded here to a better idea.
+Ben Horowitz: Yeah, no, it’s interesting. I’ve been thinking about this a lot lately because we are also natural accelerationists, but this time thing is different. If you think back, every technology, starting with fire, had an upside and a downside. But because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world.
+Sam: Would you like things to move more slowly than they are, or are about to move, at least?
+Ben: Well, I mean, I am a little worried about how fast they’re moving. And particularly because I think the encryption thing is a little bit of a canary in the coal mine on it. Given time, it’s fine. Let’s get to better encryption algorithms. Let’s be able to deal with quantum.
+Currently, encryption is based on the limits of human intelligence. We didn’t prove these work. We just haven’t figured out how to crack them. That’s kind of the state of the art. So getting to something that’s actually mathematically strong would be much better. Or provably strong. But if we first wreck the current system and don’t have time to put the new system in place, that seems bad. And I just wonder if there are many such cases.
+Sam: I think that issue of time compression, and the machines get to work at machine time and people still have to work at people time…
+Ben: Yeah.
+Sam: …the mismatch there feels tricky across a lot of dimensions. A handful of times in the last couple of decades, a small handful, I’ve come to ask you for advice about some difficult strategic or management thing. If I can do it one more… If you were me, how would you make the decision? And what would you want to see before saying, “Okay, we can pursue RSI now”?
+Ben: So, I think that’s a good question. [Sighs.] I had this conversation with Demis [Hassabis, head of Google DeepMind], who you know, and he was saying, “We kind of invented that idea, and then we backed off of it because there was so much good stuff you could get without going down that path. Why go down that path now?” Which a little bit surprised me because he’s obviously been a huge… He’s been the accelerationist, in some ways, of the whole field. But it definitely made me think.
+And his thing, which you’ve said as well, is first we’ll solve intelligence, and then we can solve everything else using intelligence. I think that’s a great way to think about it. Pushing intelligence way, way further before we’ve solved the current set of things with the current intelligence does increasingly seem a little worrisome to me, I would just say.
+But the challenge is, you can’t just stop, right? It would have to be you and Anthropic and all the labs all around the world, I would guess. And so how do you think about it? That’s the tricky bit.
+Sam: I guess a couple weeks ago we put out this proposal. Well, we started… We
+d our perplexity metrics, and we talked about why that’s good. Earlier this week, we put out something saying that a perplexity cap, gated relative to safety concerns and also these questions about the human-AI differential, we think makes sense. We are now talking about that with other labs. We’re also working on formulating a more specific proposal.
+Ben: Mm-hmm.
+Sam: I kind of think this is something… There have been many floated proposals, and this won’t be the only thing that works. There are a lot of other accidents that can happen with human-level intelligence, and they’re very bad, and you’ll need people to be responsible in other ways.
+Ben: Yeah.
+Sam: But on this one, the whole thing we’re doing here, I am reasonably optimistic that we can get to agreement. I think a lot of people feel the thing you’re saying here.
+Ben: Yeah, I think that would be good. And I also think one of the things that’s been difficult in the conversation is that a lot of the panic predictions have been kind of off the track of what’s happening. The common person is most worried about sentience and the AI having a will. But the AI doesn’t have to have a will of its own to have some person take this superintelligent thing and have it do something really fucking stupid."
+Conversation
+AI Notkilleveryoneism Memes ⏸️
+@AISafetyMemes
+Holy shit. Even Ben Horowitz of a16z (!) is now "a little worried about how fast AI is moving."
+(He just lost a fortune in crypto.)
+"I've been thinking a lot about [slowing down] lately."
+"We are natural accelerationists, but this time thing is different."
+"The encryption thing is a canary in the coal mine on it."
+"Every technology, starting with fire, had an upside and a downside. But because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world."
+"If we first wreck the current system and don’t have time to put the new system in place, that seems bad."
+(For context, a16z has been arguably the #1 force in the world spending a fortune lobbying to kill AI safety regulation. a16z's Marc Andreessen said he was spending HALF of all of his time at Mar-A-Lago influencing Trump on AI policy - in other words, full regulatory capture. Full-speed accelerationism.)
+TRANSCRIPT
+Erik Torenberg: I’m curious what you think about… Dwarkesh [Patel] just released a proposal yesterday asking for the labs to release their models to the public before they’re training on them for RSI [recursive self-improvement]. And more broadly, I’m curious what you’re hoping for from a policy perspective that could help achieve the goals that you just laid out.
+Sam Altman: I’m not sure about this method. I certainly agree with the goal. The reason that we published our perplexity numbers was to try to get people to wake up to what’s happening here. And I think more than that, it’s going to feel like the scientific advancements, week by week, month by month, where people will really feel that. And in terms of the RSI dangers, having people use the models and test them and see what they’re capable of would help.
+But I am a natural-born tech accelerationist. So this is not an easy position for me to take, saying we don’t want it to go as fast as possible, or we want some cap and we don’t want to go beyond it. That is a regretful conclusion for me. But I much more care about people continuing to thrive and be in control of the future. And I don’t know what you guys think, but my confidence interval on “we push the button on full RSI and nothing goes wrong for people” is not super high.
+And so I think we are going to need common limits about how fast and how far that is allowed to go. That seems more important to me than just saying everybody gets to use the models before we use them for automated research. But I’m open-minded here to a better idea.
+Ben Horowitz: Yeah, no, it’s interesting. I’ve been thinking about this a lot lately because we are also natural accelerationists, but this time thing is different. If you think back, every technology, starting with fire, had an upside and a downside. But because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world.
+Sam: Would you like things to move more slowly than they are, or are about to move, at least?
+Ben: Well, I mean, I am a little worried about how fast they’re moving. And particularly because I think the encryption thing is a little bit of a canary in the coal mine on it. Given time, it’s fine. Let’s get to better encryption algorithms. Let’s be able to deal with quantum.
+Currently, encryption is based on the limits of human intelligence. We didn’t prove these work. We just haven’t figured out how to crack them. That’s kind of the state of the art. So getting to something that’s actually mathematically strong would be much better. Or provably strong. But if we first wreck the current system and don’t have time to put the new system in place, that seems bad. And I just wonder if there are many such cases.
+Sam: I think that issue of time compression, and the machines get to work at machine time and people still have to work at people time…
+Ben: Yeah.
+Sam: …the mismatch there feels tricky across a lot of dimensions. A handful of times in the last couple of decades, a small handful, I’ve come to ask you for advice about some difficult strategic or management thing. If I can do it one more… If you were me, how would you make the decision? And what would you want to see before saying, “Okay, we can pursue RSI now”?
+Ben: So, I think that’s a good question. [Sighs.] I had this conversation with Demis [Hassabis, head of Google DeepMind], who you know, and he was saying, “We kind of invented that idea, and then we backed off of it because there was so much good stuff you could get without going down that path. Why go down that path now?” Which a little bit surprised me because he’s obviously been a huge… He’s been the accelerationist, in some ways, of the whole field. But it definitely made me think.
+And his thing, which you’ve said as well, is first we’ll solve intelligence, and then we can solve everything else using intelligence. I think that’s a great way to think about it. Pushing intelligence way, way further before we’ve solved the current set of things with the current intelligence does increasingly seem a little worrisome to me, I would just say.
+But the challenge is, you can’t just stop, right? It would have to be you and Anthropic and all the labs all around the world, I would guess. And so how do you think about it? That’s the tricky bit.
+Sam: I guess a couple weeks ago we put out this proposal. Well, we started… We
+d our perplexity metrics, and we talked about why that’s good. Earlier this week, we put out something saying that a perplexity cap, gated relative to safety concerns and also these questions about the human-AI differential, we think makes sense. We are now talking about that with other labs. We’re also working on formulating a more specific proposal.
+Ben: Mm-hmm.
+Sam: I kind of think this is something… There have been many floated proposals, and this won’t be the only thing that works. There are a lot of other accidents that can happen with human-level intelligence, and they’re very bad, and you’ll need people to be responsible in other ways.
+Ben: Yeah.
+Sam: But on this one, the whole thing we’re doing here, I am reasonably optimistic that we can get to agreement. I think a lot of people feel the thing you’re saying here.
+Ben: Yeah, I think that would be good. And I also think one of the things that’s been difficult in the conversation is that a lot of the panic predictions have been kind of off the track of what’s happening. The common person is most worried about sentience and the AI having a will. But the AI doesn’t have to have a will of its own to have some person take this superintelligent thing and have it do something really fucking stupid.
+00:00
+AI Notkilleveryoneism Memes ⏸️
+@AISafetyMemes
+Jun 3
+TLDR: to discredit AI safety advocates, the OpenAI/a16z Super Pac made sockpuppet accounts - PRETENDING TO BE AI SAFETY ADVOCATES - that call for violence (!)
+Yes, a false flag operation.
+Journalists should be ALL over this.
+AND - even more fucked up - after Sam Altman was
+4:51 AM · Dec 7, 2026 ·
+70.1K
+Views
+21
+66
+428
+195
+Log in or sign up for X
+See what’s happening and join the conversation
+Continue with phone Continue with Apple Continue with Google
+or
+Log in with username or email
+Relevant people
+AI Notkilleveryoneism Memes ⏸️ @ AISafetyMemes Follow
+Techno-optimist, but AGI is not like the other technologies.
+Step 1: make memes.
+Step 2: ???
+Step 3: lower p(doom)
+What’s happening
+Show more
+Terms · Privacy · Cookies · Accessibility · Ads Info · More © 2026 X Corp.
+AI Notkilleveryoneism Memes ⏸️
+@AISafetyMemes
+Holy shit. Even Ben Horowitz of a16z (!) is now "a little worried about how fast AI is moving."
+(He just lost a fortune in crypto.)
+"I've been thinking a lot about [slowing down] lately."
+"We are natural accelerationists, but this time thing is different."
+"The encryption thing is a canary in the coal mine on it."
+"Every technology, starting with fire, had an upside and a downside. But because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world."
+"If we first wreck the current system and don’t have time to put the new system in place, that seems bad."
+(For context, a16z has been arguably the #1 force in the world spending a fortune lobbying to kill AI safety regulation. a16z's Marc Andreessen said he was spending HALF of all of his time at Mar-A-Lago influencing Trump on AI policy - in other words, full regulatory capture. Full-speed accelerationism.)
+TRANSCRIPT
+Erik Torenberg: I’m curious what you think about… Dwarkesh [Patel] just released a proposal yesterday asking for the labs to release their models to the public before they’re training on them for RSI [recursive self-improvement]. And more broadly, I’m curious what you’re hoping for from a policy perspective that could help achieve the goals that you just laid out.
+Sam Altman: I’m not sure about this method. I certainly agree with the goal. The reason that we published our perplexity numbers was to try to get people to wake up to what’s happening here. And I think more than that, it’s going to feel like the scientific advancements, week by week, month by month, where people will really feel that. And in terms of the RSI dangers, having people use the models and test them and see what they’re capable of would help.
+But I am a natural-born tech accelerationist. So this is not an easy position for me to take, saying we don’t want it to go as fast as possible, or we want some cap and we don’t want to go beyond it. That is a regretful conclusion for me. But I much more care about people continuing to thrive and be in control of the future. And I don’t know what you guys think, but my confidence interval on “we push the button on full RSI and nothing goes wrong for people” is not super high.
+And so I think we are going to need common limits about how fast and how far that is allowed to go. That seems more important to me than just saying everybody gets to use the models before we use them for automated research. But I’m open-minded here to a better idea.
+Ben Horowitz: Yeah, no, it’s interesting. I’ve been thinking about this a lot lately because we are also natural accelerationists, but this time thing is different. If you think back, every technology, starting with fire, had an upside and a downside. But because we had time on our side, we could mitigate the downside and make the best use of it every time. And now we don’t. And so it is a new world.
+Sam: Would you like things to move more slowly than they are, or are about to move, at least?
+Ben: Well, I mean, I am a little worried about how fast they’re moving. And particularly because I think the encryption thing is a little bit of a canary in the coal mine on it. Given time, it’s fine. Let’s get to better encryption algorithms. Let’s be able to deal with quantum.
+Currently, encryption is based on the limits of human intelligence. We didn’t prove these work. We just haven’t figured out how to crack them. That’s kind of the state of the art. So getting to something that’s actually mathematically strong would be much better. Or provably strong. But if we first wreck the current system and don’t have time to put the new system in place, that seems bad. And I just wonder if there are many such cases.
+Sam: I think that issue of time compression, and the machines get to work at machine time and people still have to work at people time…
+Ben: Yeah.
+Sam: …the mismatch there feels tricky across a lot of dimensions. A handful of times in the last couple of decades, a small handful, I’ve come to ask you for advice about some difficult strategic or management thing. If I can do it one more… If you were me, how would you make the decision? And what would you want to see before saying, “Okay, we can pursue RSI now”?
+Ben: So, I think that’s a good question. [Sighs.] I had this conversation with Demis [Hassabis, head of Google DeepMind], who you know, and he was saying, “We kind of invented that idea, and then we backed off of it because there was so much good stuff you could get without going down that path. Why go down that path now?” Which a little bit surprised me because he’s obviously been a huge… He’s been the accelerationist, in some ways, of the whole field. But it definitely made me think.
+And his thing, which you’ve said as well, is first we’ll solve intelligence, and then we can solve everything else using intelligence. I think that’s a great way to think about it. Pushing intelligence way, way further before we’ve solved the current set of things with the current intelligence does increasingly seem a little worrisome to me, I would just say.
+But the challenge is, you can’t just stop, right? It would have to be you and Anthropic and all the labs all around the world, I would guess. And so how do you think about it? That’s the tricky bit.
+Sam: I guess a couple weeks ago we put out this proposal. Well, we started… We
+d our perplexity metrics, and we talked about why that’s good. Earlier this week, we put out something saying that a perplexity cap, gated relative to safety concerns and also these questions about the human-AI differential, we think makes sense. We are now talking about that with other labs. We’re also working on formulating a more specific proposal.
+Ben: Mm-hmm.
+Sam: I kind of think this is something… There have been many floated proposals, and this won’t be the only thing that works. There are a lot of other accidents that can happen with human-level intelligence, and they’re very bad, and you’ll need people to be responsible in other ways.
+Ben: Yeah.
+Sam: But on this one, the whole thing we’re doing here, I am reasonably optimistic that we can get to agreement. I think a lot of people feel the thing you’re saying here.
+Ben: Yeah, I think that would be good. And I also think one of the things that’s been difficult in the conversation is that a lot of the panic predictions have been kind of off the track of what’s happening. The common person is most worried about sentience and the AI having a will. But the AI doesn’t have to have a will of its own to have some person take this superintelligent thing and have it do something really fucking stupid.
+00:00
+AI Notkilleveryoneism Memes ⏸️
+@AISafetyMemes
+Jun 3
+TLDR: to discredit AI safety advocates, the OpenAI/a16z Super Pac made sockpuppet accounts - PRETENDING TO BE AI SAFETY ADVOCATES - that call for violence (!)
+Yes, a false flag operation.
+Journalists should be ALL over this.
+AND - even more fucked up - after Sam Altman was
+4:51 AM · Dec 7, 2026 ·
+70.1K
+Views
+21
+66
+428
+195
+Neil C ⏹️
+@ncurzon
+18h
+View media
+1
+1
+19
+360
+DeathRabbit
+@DRabbit679
+Dec 7
+It's darkly funny to me that some of these accs that wanted to speed things up because AI would be so amazingly transformative are now going, "wow, we gotta slow stuff down, there's too much change". Like, don't get me wrong, glad to see it, but like, what what did they think was going to happen lol.
+1
+9
+616
+Brodie Eaton
+@Brodie_Eaton_
+Dec 7
+I didn’t expect Bitcoin crashing to be seen as more of an AI-Chernobyl than basically every US federal agency being hacked but hey whatever gets everyone to wake up to the risks of AI
+1
+5

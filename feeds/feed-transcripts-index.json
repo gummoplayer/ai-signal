@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-07T02:57:11.159141+00:00",
+  "generated_at": "2026-12-08T07:21:23.647149+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
+      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "channel": "Latent Space",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "pub_date": "2026-12-08T04:26:52+00:00",
+      "transcript_path": "feeds/transcripts/5a7895dbcf6c39509937832e.txt",
+      "transcript_chars": 22320,
+      "transcript_source": "content_transcript_link",
+      "cached_at": "2026-12-08T07:21:23.647149+00:00",
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "channel": "Lenny's Podcast",
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "pub_date": "2026-12-07T16:01:47+00:00",
+      "transcript_path": "feeds/transcripts/cac8a2f445e3fa9f491ae640.txt",
+      "transcript_chars": 4409,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-08T07:21:23.647149+00:00",
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "link": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "channel": "Lenny's Podcast",
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "pub_date": "2026-12-07T13:02:54+00:00",
+      "transcript_path": "feeds/transcripts/ed525268806198364949f6af.txt",
+      "transcript_chars": 5575,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-08T07:21:23.647149+00:00",
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_cc264e4e-3f2e-4164-8a8c-aa104394122d",
       "link": "https://latent.space/p/aisys/",
@@ -12,8 +51,8 @@
       "transcript_chars": 19052,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-07T02:57:11.159141+00:00",
-      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
-      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
@@ -25,8 +64,8 @@
       "transcript_chars": 5460,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-07T02:57:11.159141+00:00",
-      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
-      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
@@ -38,8 +77,8 @@
       "transcript_chars": 14213,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-07T02:57:11.159141+00:00",
-      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
-      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
     },
     {
       "guid": "9d71af89-cfc7-4bb8-aa1d-d0e1f4440702",
@@ -51,8 +90,8 @@
       "transcript_chars": 137942,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-06T02:53:44.966902+00:00",
-      "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
-      "expires_at": "2026-12-21T02:57:11.159141+00:00"
+      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
+      "expires_at": "2026-12-22T07:21:23.647149+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
@@ -495,19 +534,6 @@
       "cached_at": "2026-11-23T02:05:21.512721+00:00",
       "last_seen_at": "2026-11-25T04:42:41.656880+00:00",
       "expires_at": "2026-12-09T04:42:41.656880+00:00"
-    },
-    {
-      "guid": "dc1b4612-51b7-48dd-b948-001e8b42b4a4",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Nvidia-Without-Jensen-Does-the-Price-Now-Make-Sense-e3sobfn",
-      "channel": "The Acquirers Podcast",
-      "title": "Nvidia Without Jensen: Does the Price Now Make Sense?",
-      "pub_date": "2026-11-21T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/b0ef717c28f429b39f009604.txt",
-      "transcript_chars": 139709,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-22T01:49:37.306870+00:00",
-      "last_seen_at": "2026-11-24T05:41:16.747592+00:00",
-      "expires_at": "2026-12-08T05:41:16.747592+00:00"
     }
   ]
 }
