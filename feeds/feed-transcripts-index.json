@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-10T10:04:25.772774+00:00",
+  "generated_at": "2026-12-11T11:16:24.309354+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
+      "link": "https://latent.space/p/lovable/",
+      "channel": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "pub_date": "2026-12-10T21:51:50+00:00",
+      "transcript_path": "feeds/transcripts/cb5b8f401308baa20943960a.txt",
+      "transcript_chars": 9176,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-11T11:16:24.309354+00:00",
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_69899305-9f8b-4a02-8bf4-68532de5a93b",
+      "link": "https://latent.space/p/decision-models-security/",
+      "channel": "Latent Space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "pub_date": "2026-12-10T14:00:00+00:00",
+      "transcript_path": "feeds/transcripts/1b1b801fd1606c4700bf8701.txt",
+      "transcript_chars": 18671,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-11T11:16:24.309354+00:00",
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+    },
     {
       "guid": "d67cd8d5-5c79-4631-a87e-53b00878e486",
       "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Bitcoin-Pays-No-Dividend--Whats-It-Worth-e3tt6lv",
@@ -12,8 +38,8 @@
       "transcript_chars": 138250,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_584efce5-2eeb-41b8-a452-ec9c6748f95d",
@@ -25,8 +51,8 @@
       "transcript_chars": 63492,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
@@ -38,8 +64,8 @@
       "transcript_chars": 5522,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57",
@@ -51,8 +77,8 @@
       "transcript_chars": 65918,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
@@ -64,8 +90,8 @@
       "transcript_chars": 11408,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-09T06:17:47.543147+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e",
@@ -77,8 +103,8 @@
       "transcript_chars": 16523,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-09T06:17:47.543147+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
@@ -90,8 +116,8 @@
       "transcript_chars": 16537,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-09T06:17:47.543147+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
+      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
+      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
@@ -547,45 +573,6 @@
       "cached_at": "2026-11-25T04:42:41.656880+00:00",
       "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
       "expires_at": "2026-12-12T03:39:07.956734+00:00"
-    },
-    {
-      "guid": "https://www.dwarkesh.com/p/rsiobjections",
-      "link": "https://www.dwarkesh.com/p/rsiobjections",
-      "channel": "Dwarkesh Patel",
-      "title": "Responding to objections to recursive self-improvement",
-      "pub_date": "2026-11-24T21:45:30+00:00",
-      "transcript_path": "feeds/transcripts/4713a9c3424c362e513b24d8.txt",
-      "transcript_chars": 71576,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-25T04:42:41.656880+00:00",
-      "last_seen_at": "2026-11-27T03:52:43.248257+00:00",
-      "expires_at": "2026-12-11T03:52:43.248257+00:00"
-    },
-    {
-      "guid": "828b39a1-03f0-42f7-bb2f-928eae197fcf",
-      "link": "https://deepmind.com/podcast",
-      "channel": "Google DeepMind Podcast",
-      "title": "The brain helped us build AI. Now AI is explaining the brain.",
-      "pub_date": "2026-11-24T18:17:32+00:00",
-      "transcript_path": "feeds/transcripts/34fafea11ed19ad77b64ae73.txt",
-      "transcript_chars": 18629,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-25T04:42:41.656880+00:00",
-      "last_seen_at": "2026-11-27T03:52:43.248257+00:00",
-      "expires_at": "2026-12-11T03:52:43.248257+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_7482e5b8-089f-4955-b288-dfe47c243039",
-      "link": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-      "channel": "Latent Space",
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "pub_date": "2026-11-24T04:14:16+00:00",
-      "transcript_path": "feeds/transcripts/50698cd835c007c2fdccbf77.txt",
-      "transcript_chars": 53798,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-24T05:41:16.747592+00:00",
-      "last_seen_at": "2026-11-27T03:52:43.248257+00:00",
-      "expires_at": "2026-12-11T03:52:43.248257+00:00"
     }
   ]
 }
