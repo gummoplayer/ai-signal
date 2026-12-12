@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11T19:00:00+00:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published": "2026-12-11T14:59:34+00:00",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
       "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "deepmind",
       "source_name": "Google DeepMind",
@@ -46,15 +73,6 @@
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
     },
     {
-      "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
       "id": "https://www.anthropic.com/news/risk-report-updates",
       "source": "anthropic",
       "source_name": "Anthropic",
@@ -80,26 +98,8 @@
       "url": "https://www.anthropic.com/research/working-papers/2026-04",
       "published": "2026-12-10T00:00:00+00:00",
       "summary": "An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028."
-    },
-    {
-      "id": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published": "2026-12-09T18:00:00+00:00",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-    },
-    {
-      "id": "https://www.anthropic.com/research/multi-agent-governance",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "The political economy of multi-agent governance",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "published": "2026-12-09T00:00:00+00:00",
-      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”"
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-11T11:16:02.375335+00:00"
+  "generated_at": "2026-12-12T11:38:23.045030+00:00"
 }

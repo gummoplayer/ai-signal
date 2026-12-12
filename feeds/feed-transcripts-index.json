@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-11T11:16:24.309354+00:00",
+  "generated_at": "2026-12-12T11:38:38.292938+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "37d07ff9-7bf4-41f2-aa53-6612d73795ae",
+      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/OpenAIs-Trillion-Dollar-Problem--Who-Will-Fund-the-Next-Round-e3u1t2n",
+      "channel": "The Acquirers Podcast",
+      "title": "OpenAI’s Trillion-Dollar Problem — Who Will Fund the Next Round?",
+      "pub_date": "2026-12-12T08:00:00+00:00",
+      "transcript_path": "feeds/transcripts/c56cb479670c6b7272cc25a2.txt",
+      "transcript_chars": 137788,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-12T11:38:38.292938+00:00",
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
+      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "channel": "Latent Space",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "pub_date": "2026-12-12T04:30:34+00:00",
+      "transcript_path": "feeds/transcripts/e40da45e163a53c16890d777.txt",
+      "transcript_chars": 74598,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-12T11:38:38.292938+00:00",
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
+      "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "channel": "Latent Space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "pub_date": "2026-12-12T01:57:00+00:00",
+      "transcript_path": "feeds/transcripts/b0880752a357d0be96540171.txt",
+      "transcript_chars": 65876,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-12T11:38:38.292938+00:00",
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "link": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "channel": "Lenny's Podcast",
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "pub_date": "2026-12-11T19:15:38+00:00",
+      "transcript_path": "feeds/transcripts/86e7294dc66b9be0a3e5c1c6.txt",
+      "transcript_chars": 5596,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-12T11:38:38.292938+00:00",
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+    },
     {
       "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
       "link": "https://latent.space/p/lovable/",
@@ -12,8 +64,8 @@
       "transcript_chars": 9176,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-11T11:16:24.309354+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_69899305-9f8b-4a02-8bf4-68532de5a93b",
@@ -25,8 +77,8 @@
       "transcript_chars": 18671,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-11T11:16:24.309354+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     },
     {
       "guid": "d67cd8d5-5c79-4631-a87e-53b00878e486",
@@ -38,8 +90,8 @@
       "transcript_chars": 138250,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_584efce5-2eeb-41b8-a452-ec9c6748f95d",
@@ -51,8 +103,8 @@
       "transcript_chars": 63492,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
@@ -64,8 +116,8 @@
       "transcript_chars": 5522,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57",
@@ -77,8 +129,8 @@
       "transcript_chars": 65918,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
+      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
+      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
@@ -521,58 +573,6 @@
       "cached_at": "2026-11-27T03:52:43.248257+00:00",
       "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
       "expires_at": "2026-12-13T02:44:49.967330+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a214b9-5541-758c-b9a3-1d85f48144ff",
-      "link": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-      "channel": "Latent Space",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "pub_date": "2026-11-25T22:28:01+00:00",
-      "transcript_path": "feeds/transcripts/5d917138cd6065374591bb6d.txt",
-      "transcript_chars": 10934,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-26T03:51:41.428813+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_b346515a-5480-4fa6-830e-a144eacab773",
-      "link": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-      "channel": "Latent Space",
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "pub_date": "2026-11-25T22:23:41+00:00",
-      "transcript_path": "feeds/transcripts/98ec15255deb26eb667e998f.txt",
-      "transcript_chars": 43279,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-26T03:51:41.428813+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
-      "link": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
-      "channel": "Lenny's Podcast",
-      "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
-      "pub_date": "2026-11-25T13:04:21+00:00",
-      "transcript_path": "feeds/transcripts/6be76bb3093bdf20ad89223c.txt",
-      "transcript_chars": 5024,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-26T03:51:41.428813+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_d721d443-2cdb-44ba-8da8-666b8311df8b",
-      "link": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-      "channel": "Latent Space",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "pub_date": "2026-11-25T04:29:07+00:00",
-      "transcript_path": "feeds/transcripts/15bd3aeae165564d6f67c5bf.txt",
-      "transcript_chars": 48525,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-25T04:42:41.656880+00:00",
-      "last_seen_at": "2026-11-28T03:39:07.956734+00:00",
-      "expires_at": "2026-12-12T03:39:07.956734+00:00"
     }
   ]
 }
