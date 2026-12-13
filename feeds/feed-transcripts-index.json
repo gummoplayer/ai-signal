@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:38:38.292938+00:00",
+  "generated_at": "2026-12-13T09:22:13.261486+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 137788,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
+      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
@@ -25,8 +25,8 @@
       "transcript_chars": 74598,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
+      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
@@ -38,8 +38,8 @@
       "transcript_chars": 65876,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
+      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
@@ -51,8 +51,8 @@
       "transcript_chars": 5596,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
+      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
@@ -64,8 +64,8 @@
       "transcript_chars": 9176,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-11T11:16:24.309354+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
+      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_69899305-9f8b-4a02-8bf4-68532de5a93b",
@@ -77,8 +77,8 @@
       "transcript_chars": 18671,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-11T11:16:24.309354+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
+      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
+      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     },
     {
       "guid": "d67cd8d5-5c79-4631-a87e-53b00878e486",
@@ -547,32 +547,6 @@
       "cached_at": "2026-11-28T03:39:07.956734+00:00",
       "last_seen_at": "2026-11-30T03:03:06.054888+00:00",
       "expires_at": "2026-12-14T03:03:06.054888+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_da868ce2-6565-4f67-8686-e33c78bee319",
-      "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-      "channel": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "pub_date": "2026-11-26T23:02:48+00:00",
-      "transcript_path": "feeds/transcripts/f52bc7f4c965c530f7ea0c80.txt",
-      "transcript_chars": 105321,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-27T03:52:43.248257+00:00",
-      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
-      "expires_at": "2026-12-13T02:44:49.967330+00:00"
-    },
-    {
-      "guid": "599689bd-5861-4aa4-b77d-50861d215447",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Raoul-Pal-Economic-History-Is-Over--The-Exponential-Age-Has-Begun-e3t16al",
-      "channel": "The Acquirers Podcast",
-      "title": "Raoul Pal: \"Economic History Is Over.\" The Exponential Age Has Begun",
-      "pub_date": "2026-11-26T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/2778b4746850815bbab47c27.txt",
-      "transcript_chars": 139733,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-27T03:52:43.248257+00:00",
-      "last_seen_at": "2026-11-29T02:44:49.967330+00:00",
-      "expires_at": "2026-12-13T02:44:49.967330+00:00"
     }
   ]
 }
