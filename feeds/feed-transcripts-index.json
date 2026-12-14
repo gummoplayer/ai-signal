@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-13T09:22:13.261486+00:00",
+  "generated_at": "2026-12-14T09:46:27.614198+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "channel": "Lenny's Podcast",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "pub_date": "2026-12-13T13:31:59+00:00",
+      "transcript_path": "feeds/transcripts/d83feee8a2731047661451b5.txt",
+      "transcript_chars": 7232,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-14T09:46:27.614198+00:00",
+      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
+      "expires_at": "2026-12-28T09:46:27.614198+00:00"
+    },
     {
       "guid": "37d07ff9-7bf4-41f2-aa53-6612d73795ae",
       "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/OpenAIs-Trillion-Dollar-Problem--Who-Will-Fund-the-Next-Round-e3u1t2n",
@@ -12,8 +25,8 @@
       "transcript_chars": 137788,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
-      "expires_at": "2026-12-27T09:22:13.261486+00:00"
+      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
+      "expires_at": "2026-12-28T09:46:27.614198+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
@@ -25,8 +38,8 @@
       "transcript_chars": 74598,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
-      "expires_at": "2026-12-27T09:22:13.261486+00:00"
+      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
+      "expires_at": "2026-12-28T09:46:27.614198+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
@@ -38,8 +51,8 @@
       "transcript_chars": 65876,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
-      "expires_at": "2026-12-27T09:22:13.261486+00:00"
+      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
+      "expires_at": "2026-12-28T09:46:27.614198+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
@@ -51,8 +64,8 @@
       "transcript_chars": 5596,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
-      "expires_at": "2026-12-27T09:22:13.261486+00:00"
+      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
+      "expires_at": "2026-12-28T09:46:27.614198+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
@@ -495,58 +508,6 @@
       "cached_at": "2026-11-30T03:03:06.054888+00:00",
       "last_seen_at": "2026-12-01T10:18:31.978097+00:00",
       "expires_at": "2026-12-15T10:18:31.978097+00:00"
-    },
-    {
-      "guid": "e91779a7-98bd-43c7-809a-531671eec8ca",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Are-Small-Cap-Investors-Really-Trading-the-10-Year-Treasury-e3t4jh8",
-      "channel": "The Acquirers Podcast",
-      "title": "Are Small-Cap Investors Really Trading the 10-Year Treasury?",
-      "pub_date": "2026-11-28T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/6d1020bd07c359507aa34734.txt",
-      "transcript_chars": 138804,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-29T02:44:49.967330+00:00",
-      "last_seen_at": "2026-11-30T03:03:06.054888+00:00",
-      "expires_at": "2026-12-14T03:03:06.054888+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_e91b280a-b9b3-42b4-b3dc-8a8e7577f764",
-      "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "channel": "Latent Space",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "pub_date": "2026-11-28T03:45:59+00:00",
-      "transcript_path": "feeds/transcripts/7f7cea246dd30364b559ed98.txt",
-      "transcript_chars": 50447,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-29T02:44:49.967330+00:00",
-      "last_seen_at": "2026-11-30T03:03:06.054888+00:00",
-      "expires_at": "2026-12-14T03:03:06.054888+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a21efa-24c7-769b-afbe-cd7e135e4e85",
-      "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-      "channel": "Latent Space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "pub_date": "2026-11-27T22:19:18+00:00",
-      "transcript_path": "feeds/transcripts/c318db82d527dd407c38687e.txt",
-      "transcript_chars": 11102,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-28T03:39:07.956734+00:00",
-      "last_seen_at": "2026-11-30T03:03:06.054888+00:00",
-      "expires_at": "2026-12-14T03:03:06.054888+00:00"
-    },
-    {
-      "guid": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-      "link": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
-      "channel": "Dwarkesh Patel",
-      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
-      "pub_date": "2026-11-27T18:01:14+00:00",
-      "transcript_path": "feeds/transcripts/06789f317d04dab64aa98f71.txt",
-      "transcript_chars": 95042,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-11-28T03:39:07.956734+00:00",
-      "last_seen_at": "2026-11-30T03:03:06.054888+00:00",
-      "expires_at": "2026-12-14T03:03:06.054888+00:00"
     }
   ]
 }

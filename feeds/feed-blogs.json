@@ -1,24 +1,5 @@
 {
-  "articles": [
-    {
-      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published": "2026-12-11T19:00:00+00:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    },
-    {
-      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "published": "2026-12-11T14:59:34+00:00",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-    }
-  ],
+  "articles": [],
   "errors": null,
-  "generated_at": "2026-12-13T09:22:04.505835+00:00"
+  "generated_at": "2026-12-14T09:46:14.738635+00:00"
 }
