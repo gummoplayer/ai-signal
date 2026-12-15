@@ -1,5 +1,69 @@
 {
-  "articles": [],
+  "articles": [
+    {
+      "id": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published": "2026-12-15T06:00:00+00:00",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "id": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026."
+    },
+    {
+      "id": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing."
+    },
+    {
+      "id": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14T20:00:00+00:00",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "id": "https://openai.com/index/meet-skydive",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "id": "https://openai.com/index/is-insurance-the-answer",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "id": "https://openai.com/index/preserving-human-understanding",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published": "2026-12-14T12:00:00+00:00",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    }
+  ],
   "errors": null,
-  "generated_at": "2026-12-14T09:46:14.738635+00:00"
+  "generated_at": "2026-12-15T15:52:02.466438+00:00"
 }
