@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-15T16:00:37.225914+00:00",
+  "generated_at": "2026-12-16T09:39:59.696112+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
+      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "channel": "Latent Space",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "pub_date": "2026-12-16T05:10:37+00:00",
+      "transcript_path": "feeds/transcripts/8455a1087d92d906d7d27017.txt",
+      "transcript_chars": 57448,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-16T09:39:59.696112+00:00",
+      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
+      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
+      "link": "https://latent.space/p/harbor/",
+      "channel": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "pub_date": "2026-12-15T21:51:03+00:00",
+      "transcript_path": "feeds/transcripts/7dddf872f6b23ae6274391be.txt",
+      "transcript_chars": 10976,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-16T09:39:59.696112+00:00",
+      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
+      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+    },
     {
       "guid": "https://www.lennysnewsletter.com/p/google-is-cooking",
       "link": "https://www.lennysnewsletter.com/p/google-is-cooking",
@@ -12,8 +38,8 @@
       "transcript_chars": 6142,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-15T16:00:37.225914+00:00",
-      "expires_at": "2026-12-29T16:00:37.225914+00:00"
+      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
+      "expires_at": "2026-12-30T09:39:59.696112+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
@@ -25,8 +51,8 @@
       "transcript_chars": 67273,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-15T16:00:37.225914+00:00",
-      "expires_at": "2026-12-29T16:00:37.225914+00:00"
+      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
+      "expires_at": "2026-12-30T09:39:59.696112+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
@@ -38,8 +64,8 @@
       "transcript_chars": 7826,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-15T16:00:37.225914+00:00",
-      "expires_at": "2026-12-29T16:00:37.225914+00:00"
+      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
+      "expires_at": "2026-12-30T09:39:59.696112+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
@@ -51,8 +77,8 @@
       "transcript_chars": 7232,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-14T09:46:27.614198+00:00",
-      "last_seen_at": "2026-12-15T16:00:37.225914+00:00",
-      "expires_at": "2026-12-29T16:00:37.225914+00:00"
+      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
+      "expires_at": "2026-12-30T09:39:59.696112+00:00"
     },
     {
       "guid": "37d07ff9-7bf4-41f2-aa53-6612d73795ae",

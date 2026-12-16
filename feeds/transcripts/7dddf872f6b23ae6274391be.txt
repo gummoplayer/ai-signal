@@ -1,0 +1,211 @@
+How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest — Latent Space Skip to content
+The AI Engineer publication
+Search ⌘ K
+Appearance Light Dark System
+Welcome back ⌄
+Signed in with Google Email & account My shortlist Membership & billing View paid plans Sign out
+← Podcasts
+How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest
+Latent.Space
+Dec 15 · 57 min
+Read transcript Captions (VTT)
+Play video
+How did the team behind Terminal-Bench end up building the standard for AI agent evals?
+When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.
+Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.
+If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through.
+Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest ’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.
+In this episode
+From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench
+How to run hundreds of isolated trials in parallel
+What changes when the user in your eval is another model?
+A live walkthrough of a math task in Harbor Hub
+How to catch an agent reward hacking the reward hacking check
+Turning “this sucks” into a rubric the next agent can use
+Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task
+How to stop an expensive eval early when a model is losing
+What $400M a week in token spend measures and when to start post-training
+Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira .
+Disclosure — swyx is an angel investor in Manifest.
+Show notes
+Alex Shaw (@alexgshaw)
+Manifest and Harbor Hub launch
+Xiangning Lin’s NeurIPS takeaways
+Harbor documentation
+Harbor Hub
+Our earlier Terminal-Bench episode
+Chapters
+00:00 How Harbor became the standard for agent evals
+00:37 Manifest
+01:20 Evals 301
+01:40 Jira by Atlassian
+02:33 Alex Shaw introduces Manifest
+03:43 Harbor takes off
+04:24 From SWE-bench patches to terminal agents
+06:46 Inside a Harbor task
+11:08 Why Terminal-Bench keeps getting harder
+16:30 A math task in Harbor Hub
+20:30 Testing the grader by asking agents to cheat
+26:00 Turning taste into a writing rubric
+31:00 How teams use evals to build software
+34:36 Sharing tasks and comparing runs in Harbor Hub
+39:39 What makes a good eval task?
+42:59 Picking a model without running every combination
+45:30 Who Manifest is hiring
+49:00 How the founders met
+53:22 Disclosure — swyx invested in Manifest
+54:14 500T tokens a week at recording, 600T+ at launch
+55:13 When to post-train
+Thanks for reading
+Stay a little ahead of the curve.
+Fresh ideas, original reporting, and deep conversations in your inbox.
+to Latent Space
+Next up · London AI Engineer Europe 2027 February 17–19 · ExCeL London
+Europe's flagship technical AI conference returns for three days, bringing the world's leading AI labs, platforms and tools to Europe's builders.
+Get tickets
+Most popular
+Past 30 days All time
+1 The Case for AI Systems Engineering
+2 The War Against Slop and an Emerging Weapon to Fight it: Formal Verification
+3 Perplexity hits a $1B revenue run rate, up 4x in 2026
+4 Scaling without Slop
+5 Anthropic joins OpenAI and MAI to shows its Pretraining Curve.
+1 The 2025 AI Engineer Reading List
+2 Taste is your moat — with Dylan Field, Figma
+3 The Rise of the AI Engineer
+4 o1 isn’t a chat model (and that’s the point)
+5 GPT-5 Hands-On: Welcome to the Stone Age
+Best of AI
+AK
+Person · Wiki
+Andy Konwinski
+Co-founder of Laude Institute, Databricks and Perplexity, supporting open AI research and evaluations grounded in real software work.
+AI-generated. Awaiting human review.
+As of 2026-09-20 Open profile Back to article Full wiki entry
+Keep exploring
+The archive
+Find more essays and conversations in the archive →
+By and for AI engineers. Original analysis, the podcast and the daily AI News briefing.
+Explore
+Articles AI News Podcasts YouTube The archive The wiki Best of AI
+Community
+Community AI news The Latent Space community AI Engineer conferences
+to the newsletter Become a paid member About us Sponsorship inquiries
+Listen & follow
+Apple Podcasts Spotify YouTube X / Twitter RSS feeds Podcast RSS
+© 2026 Latent Space Meet us at
+Status Privacy Terms
+×
+Join Latent Space.
+Google sign-in…
+or
+by email Email address
+Choose your newsletters Newsletters Select all Latent Space 2–3 times a week AI engineering insights and conversations. AI for Science 2–3 times a month How AI is changing scientific discovery. AINews Every weekday The day’s essential AI news. Browse samples
+Latent Space AI engineering insights and conversations.
+Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z
+× From the conversation
+OpenAI’s road to AGI
+A conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Claude Code’s next era
+Thariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Why this time is different
+Marc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.
+Read the story ↗ Watch episode ↗
+AI for Science How AI is changing scientific discovery.
+Mark Zuckerberg & Priscilla Chan Biohub · CZI Anima Anandkumar Caltech John Platt Google
+× From the conversation
+Can AI help cure all disease?
+Priscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Foundation models for physics
+Anima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.
+Read the story ↗ Watch episode ↗
+× From the conversation
+The AI scientist
+John Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.
+Read the story ↗ Watch episode ↗
+AINews The day’s essential AI news.
+Read sample ↗ MCP Apps Read sample ↗ AI Combinator Read sample ↗ Kimi K2.5
+× From the briefing
+Apps arrive inside Claude
+Anthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.
+Read the issue ↗
+× From the briefing
+Sam Altman’s AI Combinator
+What Sam Altman’s town hall reveals about building startups in the age of AI.
+Read the issue ↗
+× From the briefing
+Kimi K2.5 raises the open-model bar
+Moonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.
+Read the issue ↗
+Verification unavailable. Try again
+free
+Free. Change your preferences or un
+any time.
+Explore Latent Space Pro → Full weekday AINews by email. Support our work.
+Choose your newsletters Newsletters Select all Latent Space 2–3 times a week AI engineering insights and conversations. AI for Science 2–3 times a month How AI is changing scientific discovery. AINews Every weekday The day’s essential AI news. Browse samples
+Latent Space AI engineering insights and conversations.
+Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z
+× From the conversation
+OpenAI’s road to AGI
+A conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Claude Code’s next era
+Thariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Why this time is different
+Marc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.
+Read the story ↗ Watch episode ↗
+AI for Science How AI is changing scientific discovery.
+Mark Zuckerberg & Priscilla Chan Biohub · CZI Anima Anandkumar Caltech John Platt Google
+× From the conversation
+Can AI help cure all disease?
+Priscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.
+Read the story ↗ Watch episode ↗
+× From the conversation
+Foundation models for physics
+Anima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.
+Read the story ↗ Watch episode ↗
+× From the conversation
+The AI scientist
+John Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.
+Read the story ↗ Watch episode ↗
+AINews The day’s essential AI news.
+Read sample ↗ MCP Apps Read sample ↗ AI Combinator Read sample ↗ Kimi K2.5
+× From the briefing
+Apps arrive inside Claude
+Anthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.
+Read the issue ↗
+× From the briefing
+Sam Altman’s AI Combinator
+What Sam Altman’s town hall reveals about building startups in the age of AI.
+Read the issue ↗
+× From the briefing
+Kimi K2.5 raises the open-model bar
+Moonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.
+Read the issue ↗
+Uncheck all to create an account without newsletter emails.
+Finish
+Email preferences
+to the newsletter Sign out
+Sign in to manage preferences Use a different email
+Help us reach your inbox.
+We recently moved email providers. Look for Latent Space in your inbox, Spam or Promotions. If we're in Spam, mark the message as “Not spam,” then move it to your inbox. This helps future emails reach you.
+Keep exploring
+Discover technical newsletters we recommend, then explore Latent Space membership. Both are optional.
+Discover newsletters View paid plans
+Continue reading
+Your newsletter choice is optional. How we use your account data .
+The AI Engineer publication
+Conversations that move AI forward.
+Meet the people building it. Then go deeper.
+Get the newsletters ↓
+Mark Zuckerberg Meta Satya Nadella Microsoft Cat Wu Anthropic Boris Cherny Anthropic Diogo Almeida TypeSafe Jeff Dean Google George Hotz tiny corp Noam Brown OpenAI Katelyn Lesse Anthropic Dylan Patel SemiAnalysis Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z Explore ↗
+Guests and affiliations at the time of recording. ← →
