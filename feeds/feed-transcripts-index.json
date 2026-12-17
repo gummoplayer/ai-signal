@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:39:59.696112+00:00",
+  "generated_at": "2026-12-17T02:00:00.261840+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 57448,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-16T09:39:59.696112+00:00",
-      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
-      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+      "last_seen_at": "2026-12-17T02:00:00.261840+00:00",
+      "expires_at": "2026-12-31T02:00:00.261840+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
@@ -25,8 +25,8 @@
       "transcript_chars": 10976,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-16T09:39:59.696112+00:00",
-      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
-      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+      "last_seen_at": "2026-12-17T02:00:00.261840+00:00",
+      "expires_at": "2026-12-31T02:00:00.261840+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/google-is-cooking",
@@ -38,8 +38,8 @@
       "transcript_chars": 6142,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
-      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+      "last_seen_at": "2026-12-17T02:00:00.261840+00:00",
+      "expires_at": "2026-12-31T02:00:00.261840+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
@@ -51,8 +51,8 @@
       "transcript_chars": 67273,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
-      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+      "last_seen_at": "2026-12-17T02:00:00.261840+00:00",
+      "expires_at": "2026-12-31T02:00:00.261840+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
@@ -64,8 +64,8 @@
       "transcript_chars": 7826,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
-      "expires_at": "2026-12-30T09:39:59.696112+00:00"
+      "last_seen_at": "2026-12-17T02:00:00.261840+00:00",
+      "expires_at": "2026-12-31T02:00:00.261840+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
@@ -521,45 +521,6 @@
       "cached_at": "2026-12-01T10:18:31.978097+00:00",
       "last_seen_at": "2026-12-03T21:16:04.202707+00:00",
       "expires_at": "2026-12-17T21:16:04.202707+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-      "channel": "Lenny's Podcast",
-      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-      "pub_date": "2026-11-30T16:02:00+00:00",
-      "transcript_path": "feeds/transcripts/45bdf89d8190a2a957f029ac.txt",
-      "transcript_chars": 8538,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_7819bd11-b807-4401-9c3e-c7f4ed11a304",
-      "link": "https://latent.space/p/canva/",
-      "channel": "Latent Space",
-      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-      "pub_date": "2026-11-30T15:00:00+00:00",
-      "transcript_path": "feeds/transcripts/81cbc94d2fb14477f9e7fedd.txt",
-      "transcript_chars": 17457,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-      "link": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-      "channel": "Lenny's Podcast",
-      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-      "pub_date": "2026-11-30T13:04:13+00:00",
-      "transcript_path": "feeds/transcripts/12b0c515fe404e0724d215bf.txt",
-      "transcript_chars": 5243,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-01T10:18:31.978097+00:00",
-      "last_seen_at": "2026-12-02T17:08:05.064765+00:00",
-      "expires_at": "2026-12-16T17:08:05.064765+00:00"
     }
   ]
 }
