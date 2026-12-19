@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-18T01:06:14.671156+00:00",
+  "generated_at": "2026-12-19T00:58:11.295754+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9",
+      "link": "https://latent.space/p/databricks-unity-ontology/",
+      "channel": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "pub_date": "2026-12-18T17:59:00+00:00",
+      "transcript_path": "feeds/transcripts/121156ff54076aabfb43002d.txt",
+      "transcript_chars": 18226,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-19T00:58:11.295754+00:00",
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c",
+      "link": "https://latent.space/p/atlassian/",
+      "channel": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "pub_date": "2026-12-18T15:00:00+00:00",
+      "transcript_path": "feeds/transcripts/ada8410a6ebc36327cf91160.txt",
+      "transcript_chars": 10615,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-19T00:58:11.295754+00:00",
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
+      "link": "https://latent.space/p/ainews-claude-conjectures/",
+      "channel": "Latent Space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "pub_date": "2026-12-18T03:39:31+00:00",
+      "transcript_path": "feeds/transcripts/cf1b1f706b1d5aa4e8ef3b5f.txt",
+      "transcript_chars": 70418,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-19T00:58:11.295754+00:00",
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3",
       "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
@@ -12,8 +51,8 @@
       "transcript_chars": 20843,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
@@ -25,8 +64,8 @@
       "transcript_chars": 101383,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91",
@@ -38,8 +77,8 @@
       "transcript_chars": 77278,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf",
@@ -51,8 +90,8 @@
       "transcript_chars": 122025,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
@@ -64,8 +103,8 @@
       "transcript_chars": 57448,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-16T09:39:59.696112+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
+      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
+      "expires_at": "2027-01-02T00:58:11.295754+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
@@ -508,58 +547,6 @@
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
       "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
       "expires_at": "2026-12-19T03:14:14.873404+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
-      "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-      "channel": "Latent Space",
-      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "pub_date": "2026-12-02T00:02:51+00:00",
-      "transcript_path": "feeds/transcripts/847d588a5c2f0b6fde9358ab.txt",
-      "transcript_chars": 47659,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
-    },
-    {
-      "guid": "https://lexfridman.com/?p=7841",
-      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
-      "channel": "Lex Fridman",
-      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-      "pub_date": "2026-12-01T22:43:29+00:00",
-      "transcript_path": "feeds/transcripts/8d4d2380e46d05a8b90cecfb.txt",
-      "transcript_chars": 248614,
-      "transcript_source": "description_transcript_link",
-      "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728",
-      "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-      "channel": "Latent Space",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "pub_date": "2026-12-01T20:18:12+00:00",
-      "transcript_path": "feeds/transcripts/9bd85ea7e0ba27fb2315555a.txt",
-      "transcript_chars": 10861,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-      "link": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-      "channel": "Lenny's Podcast",
-      "title": "Be brief. Be brilliant. Be gone.",
-      "pub_date": "2026-12-01T14:03:50+00:00",
-      "transcript_path": "feeds/transcripts/23d8ff57bc899881519d4540.txt",
-      "transcript_chars": 20608,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-02T17:08:05.064765+00:00",
-      "last_seen_at": "2026-12-04T10:52:20.865335+00:00",
-      "expires_at": "2026-12-18T10:52:20.865335+00:00"
     }
   ]
 }
