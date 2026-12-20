@@ -28,33 +28,15 @@
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
     },
     {
-      "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/qodo",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-    },
-    {
-      "id": "https://www.anthropic.com/research/progress-on-flashprove",
+      "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "anthropic",
       "source_name": "Anthropic",
-      "title": "Progress on FlashProve: New features and improved efficiency",
-      "url": "https://www.anthropic.com/research/progress-on-flashprove",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs."
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
     }
   ],
   "errors": null,
-  "generated_at": "2026-12-19T00:57:58.436882+00:00"
+  "generated_at": "2026-12-20T00:17:50.151333+00:00"
 }

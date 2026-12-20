@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-19T00:58:11.295754+00:00",
+  "generated_at": "2026-12-20T00:18:03.585110+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
+      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "channel": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "pub_date": "2026-12-19T06:17:33+00:00",
+      "transcript_path": "feeds/transcripts/739c3a68a3c6c26057a48d74.txt",
+      "transcript_chars": 69406,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-20T00:18:03.585110+00:00",
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9",
       "link": "https://latent.space/p/databricks-unity-ontology/",
@@ -12,8 +25,8 @@
       "transcript_chars": 18226,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-19T00:58:11.295754+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c",
@@ -25,8 +38,8 @@
       "transcript_chars": 10615,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-19T00:58:11.295754+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
@@ -38,8 +51,8 @@
       "transcript_chars": 70418,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-19T00:58:11.295754+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3",
@@ -51,8 +64,8 @@
       "transcript_chars": 20843,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
@@ -64,8 +77,8 @@
       "transcript_chars": 101383,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_92737ffe-f24e-4730-8e56-69bc4c4bbd91",
@@ -77,8 +90,8 @@
       "transcript_chars": 77278,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf",
@@ -90,8 +103,8 @@
       "transcript_chars": 122025,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
+      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
+      "expires_at": "2027-01-03T00:18:03.585110+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
@@ -521,32 +534,6 @@
       "cached_at": "2026-12-03T21:16:04.202707+00:00",
       "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
       "expires_at": "2026-12-20T02:53:44.966902+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
-      "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-      "channel": "Latent Space",
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "pub_date": "2026-12-03T02:15:24+00:00",
-      "transcript_path": "feeds/transcripts/f3bbe80df47d8e8c03843108.txt",
-      "transcript_chars": 103854,
-      "transcript_source": "episode_transcript_link",
-      "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
-    },
-    {
-      "guid": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "channel": "Dwarkesh Patel",
-      "title": "Anthropic & OpenAI should release their secret internal models",
-      "pub_date": "2026-12-02T19:23:03+00:00",
-      "transcript_path": "feeds/transcripts/dc13d64124670547901d2b3c.txt",
-      "transcript_chars": 26333,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-05T03:14:14.873404+00:00",
-      "expires_at": "2026-12-19T03:14:14.873404+00:00"
     }
   ]
 }
