@@ -1,42 +1,5 @@
 {
-  "articles": [
-    {
-      "id": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    },
-    {
-      "id": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-      "id": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-      "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "anthropic",
-      "source_name": "Anthropic",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
-    }
-  ],
+  "articles": [],
   "errors": null,
-  "generated_at": "2026-12-20T00:17:50.151333+00:00"
+  "generated_at": "2026-12-21T00:51:00.232894+00:00"
 }

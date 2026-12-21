@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-20T00:18:03.585110+00:00",
+  "generated_at": "2026-12-21T00:51:14.653693+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://lexfridman.com/?p=7849",
+      "link": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "channel": "Lex Fridman",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "pub_date": "2026-12-20T22:41:25+00:00",
+      "transcript_path": "feeds/transcripts/a163d2a22d28de913e62670d.txt",
+      "transcript_chars": 170686,
+      "transcript_source": "description_transcript_link",
+      "cached_at": "2026-12-21T00:51:14.653693+00:00",
+      "last_seen_at": "2026-12-21T00:51:14.653693+00:00",
+      "expires_at": "2027-01-04T00:51:14.653693+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
       "link": "https://latent.space/p/ainews-gpt-live-1-2/",
@@ -12,8 +25,8 @@
       "transcript_chars": 69406,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-20T00:18:03.585110+00:00",
-      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
-      "expires_at": "2027-01-03T00:18:03.585110+00:00"
+      "last_seen_at": "2026-12-21T00:51:14.653693+00:00",
+      "expires_at": "2027-01-04T00:51:14.653693+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_6f8e767a-abd8-4f2a-bcab-3fefd730f7a9",
@@ -25,8 +38,8 @@
       "transcript_chars": 18226,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-19T00:58:11.295754+00:00",
-      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
-      "expires_at": "2027-01-03T00:18:03.585110+00:00"
+      "last_seen_at": "2026-12-21T00:51:14.653693+00:00",
+      "expires_at": "2027-01-04T00:51:14.653693+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c",
@@ -38,8 +51,8 @@
       "transcript_chars": 10615,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-19T00:58:11.295754+00:00",
-      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
-      "expires_at": "2027-01-03T00:18:03.585110+00:00"
+      "last_seen_at": "2026-12-21T00:51:14.653693+00:00",
+      "expires_at": "2027-01-04T00:51:14.653693+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_2faf7659-228a-488b-8f53-918e14ce0c76",
@@ -51,8 +64,8 @@
       "transcript_chars": 70418,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-19T00:58:11.295754+00:00",
-      "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
-      "expires_at": "2027-01-03T00:18:03.585110+00:00"
+      "last_seen_at": "2026-12-21T00:51:14.653693+00:00",
+      "expires_at": "2027-01-04T00:51:14.653693+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_7d0f3d91-202f-425b-bcdd-ccff36c01bc3",
@@ -495,45 +508,6 @@
       "cached_at": "2026-12-04T10:52:20.865335+00:00",
       "last_seen_at": "2026-12-07T02:57:11.159141+00:00",
       "expires_at": "2026-12-21T02:57:11.159141+00:00"
-    },
-    {
-      "guid": "795c8b41-e684-4243-8302-ead2c91d8041",
-      "link": "https://deepmind.com/podcast",
-      "channel": "Google DeepMind Podcast",
-      "title": "Reading between the data: AI & economic growth",
-      "pub_date": "2026-12-03T18:24:11+00:00",
-      "transcript_path": "feeds/transcripts/1a2512f4e0aa1ff17fb6113a.txt",
-      "transcript_chars": 18629,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
-    },
-    {
-      "guid": "68ef2416-f61b-46c7-a13d-448debd67b6f",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/What-Counts-as-an-AI-Stock--Ted-Wagenknecht-on-the-Goldman-Sachs-AI-Index-e3te42m",
-      "channel": "The Acquirers Podcast",
-      "title": "What Counts as an AI Stock? Ted Wagenknecht on the Goldman Sachs AI Index",
-      "pub_date": "2026-12-03T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/19833f98787c6c4752081525.txt",
-      "transcript_chars": 138840,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
-      "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "channel": "Latent Space",
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "pub_date": "2026-12-03T06:03:43+00:00",
-      "transcript_path": "feeds/transcripts/2b41b157148d89f5513586e0.txt",
-      "transcript_chars": 59420,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-03T21:16:04.202707+00:00",
-      "last_seen_at": "2026-12-06T02:53:44.966902+00:00",
-      "expires_at": "2026-12-20T02:53:44.966902+00:00"
     }
   ]
 }
