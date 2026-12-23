@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-22T02:57:32.826881+00:00",
+  "generated_at": "2026-12-23T01:53:22.814864+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "link": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "channel": "Dwarkesh Patel",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "pub_date": "2026-12-22T17:17:06+00:00",
+      "transcript_path": "feeds/transcripts/3ccda133dd282c7448b13e8d.txt",
+      "transcript_chars": 76104,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-23T01:53:22.814864+00:00",
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "link": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "channel": "Lenny's Podcast",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "pub_date": "2026-12-22T13:31:57+00:00",
+      "transcript_path": "feeds/transcripts/d957f8e39db86d727271bbf8.txt",
+      "transcript_chars": 4703,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-23T01:53:22.814864+00:00",
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
+      "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "channel": "Latent Space",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "pub_date": "2026-12-22T03:18:21+00:00",
+      "transcript_path": "feeds/transcripts/9ca2fe22798fb25a8302d10a.txt",
+      "transcript_chars": 87120,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-23T01:53:22.814864+00:00",
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+    },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
       "link": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
@@ -12,8 +51,8 @@
       "transcript_chars": 3670,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T02:57:32.826881+00:00",
-      "last_seen_at": "2026-12-22T02:57:32.826881+00:00",
-      "expires_at": "2027-01-05T02:57:32.826881+00:00"
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
@@ -25,8 +64,8 @@
       "transcript_chars": 6529,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T02:57:32.826881+00:00",
-      "last_seen_at": "2026-12-22T02:57:32.826881+00:00",
-      "expires_at": "2027-01-05T02:57:32.826881+00:00"
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_76871f1a-0f3f-4456-a9a1-19e82e0fba6a",
@@ -38,8 +77,8 @@
       "transcript_chars": 103228,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T02:57:32.826881+00:00",
-      "last_seen_at": "2026-12-22T02:57:32.826881+00:00",
-      "expires_at": "2027-01-05T02:57:32.826881+00:00"
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7849",
@@ -51,8 +90,8 @@
       "transcript_chars": 170686,
       "transcript_source": "description_transcript_link",
       "cached_at": "2026-12-21T00:51:14.653693+00:00",
-      "last_seen_at": "2026-12-22T02:57:32.826881+00:00",
-      "expires_at": "2027-01-05T02:57:32.826881+00:00"
+      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
+      "expires_at": "2027-01-06T01:53:22.814864+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_28709dac-4aa5-40e1-af42-dcf09cc6f8b9",
@@ -469,32 +508,6 @@
       "cached_at": "2026-12-07T02:57:11.159141+00:00",
       "last_seen_at": "2026-12-09T06:17:47.543147+00:00",
       "expires_at": "2026-12-23T06:17:47.543147+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
-      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "channel": "Latent Space",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "pub_date": "2026-12-06T05:37:01+00:00",
-      "transcript_path": "feeds/transcripts/6858af9c72b7d9abec2df92f.txt",
-      "transcript_chars": 14213,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-07T02:57:11.159141+00:00",
-      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
-      "expires_at": "2026-12-22T07:21:23.647149+00:00"
-    },
-    {
-      "guid": "9d71af89-cfc7-4bb8-aa1d-d0e1f4440702",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Did-Your-Investment-Actually-Make-Money--Buffetts-Hamburger-Test-e3tee93",
-      "channel": "The Acquirers Podcast",
-      "title": "Did Your Investment Actually Make Money? Buffett’s Hamburger Test",
-      "pub_date": "2026-12-05T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/798bbf971cec073e591db561.txt",
-      "transcript_chars": 137942,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-06T02:53:44.966902+00:00",
-      "last_seen_at": "2026-12-08T07:21:23.647149+00:00",
-      "expires_at": "2026-12-22T07:21:23.647149+00:00"
     }
   ]
 }
