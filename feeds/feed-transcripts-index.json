@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-12-23T01:53:22.814864+00:00",
+  "generated_at": "2026-12-24T02:05:16.415666+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea",
+      "link": "https://latent.space/p/openai-agentic-modes/",
+      "channel": "Latent Space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "pub_date": "2026-12-23T15:00:00+00:00",
+      "transcript_path": "feeds/transcripts/b9b46166e0129beaee50f41a.txt",
+      "transcript_chars": 17978,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-24T02:05:16.415666+00:00",
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "link": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "channel": "Lenny's Podcast",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "pub_date": "2026-12-23T13:02:43+00:00",
+      "transcript_path": "feeds/transcripts/9a4b1d8652ac70d855312f38.txt",
+      "transcript_chars": 4796,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-24T02:05:16.415666+00:00",
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac",
+      "link": "https://latent.space/p/ainews-openhands-micro1/",
+      "channel": "Latent Space",
+      "title": "[AINews] The $100M market for your company's data",
+      "pub_date": "2026-12-23T07:44:11+00:00",
+      "transcript_path": "feeds/transcripts/d6257fd7a129e98812e402b5.txt",
+      "transcript_chars": 71093,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-24T02:05:16.415666+00:00",
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+    },
     {
       "guid": "https://www.dwarkesh.com/p/sergey-levine-2",
       "link": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -12,8 +51,8 @@
       "transcript_chars": 76104,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-23T01:53:22.814864+00:00",
-      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
-      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
@@ -25,8 +64,8 @@
       "transcript_chars": 4703,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-23T01:53:22.814864+00:00",
-      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
-      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
@@ -38,8 +77,8 @@
       "transcript_chars": 87120,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-23T01:53:22.814864+00:00",
-      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
-      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
@@ -51,8 +90,8 @@
       "transcript_chars": 3670,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T02:57:32.826881+00:00",
-      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
-      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
@@ -64,8 +103,8 @@
       "transcript_chars": 6529,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T02:57:32.826881+00:00",
-      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
-      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_76871f1a-0f3f-4456-a9a1-19e82e0fba6a",
@@ -77,8 +116,8 @@
       "transcript_chars": 103228,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-22T02:57:32.826881+00:00",
-      "last_seen_at": "2026-12-23T01:53:22.814864+00:00",
-      "expires_at": "2027-01-06T01:53:22.814864+00:00"
+      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
+      "expires_at": "2027-01-07T02:05:16.415666+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7849",
@@ -482,32 +521,6 @@
       "cached_at": "2026-12-08T07:21:23.647149+00:00",
       "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
       "expires_at": "2026-12-24T10:04:25.772774+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_cc264e4e-3f2e-4164-8a8c-aa104394122d",
-      "link": "https://latent.space/p/aisys/",
-      "channel": "Latent Space",
-      "title": "The Case for AI Systems Engineering",
-      "pub_date": "2026-12-06T21:52:58+00:00",
-      "transcript_path": "feeds/transcripts/548e685319a563ccf292f1fc.txt",
-      "transcript_chars": 19052,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-07T02:57:11.159141+00:00",
-      "last_seen_at": "2026-12-09T06:17:47.543147+00:00",
-      "expires_at": "2026-12-23T06:17:47.543147+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-      "link": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-      "channel": "Lenny's Podcast",
-      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-      "pub_date": "2026-12-06T13:31:28+00:00",
-      "transcript_path": "feeds/transcripts/3582c9bd5b5c002953cded3c.txt",
-      "transcript_chars": 5460,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-07T02:57:11.159141+00:00",
-      "last_seen_at": "2026-12-09T06:17:47.543147+00:00",
-      "expires_at": "2026-12-23T06:17:47.543147+00:00"
     }
   ]
 }
