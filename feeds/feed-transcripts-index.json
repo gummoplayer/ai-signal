@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-24T02:05:16.415666+00:00",
+  "generated_at": "2026-12-25T02:00:27.218666+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
+      "link": "https://latent.space/p/ainews-agent-oversight/",
+      "channel": "Latent Space",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "pub_date": "2026-12-24T08:09:05+00:00",
+      "transcript_path": "feeds/transcripts/c11ae8a53e26ff3e6041d24d.txt",
+      "transcript_chars": 77040,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-25T02:00:27.218666+00:00",
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea",
       "link": "https://latent.space/p/openai-agentic-modes/",
@@ -12,8 +25,8 @@
       "transcript_chars": 17978,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-24T02:05:16.415666+00:00",
-      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
-      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
@@ -25,8 +38,8 @@
       "transcript_chars": 4796,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-24T02:05:16.415666+00:00",
-      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
-      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac",
@@ -38,8 +51,8 @@
       "transcript_chars": 71093,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-24T02:05:16.415666+00:00",
-      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
-      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
     },
     {
       "guid": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -51,8 +64,8 @@
       "transcript_chars": 76104,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-23T01:53:22.814864+00:00",
-      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
-      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
@@ -64,8 +77,8 @@
       "transcript_chars": 4703,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-23T01:53:22.814864+00:00",
-      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
-      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_6dfda6ef-be7a-4fd7-bd07-664316401831",
@@ -77,8 +90,8 @@
       "transcript_chars": 87120,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-23T01:53:22.814864+00:00",
-      "last_seen_at": "2026-12-24T02:05:16.415666+00:00",
-      "expires_at": "2027-01-07T02:05:16.415666+00:00"
+      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
+      "expires_at": "2027-01-08T02:00:27.218666+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
@@ -482,45 +495,6 @@
       "cached_at": "2026-12-09T06:17:47.543147+00:00",
       "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
       "expires_at": "2026-12-25T11:16:24.309354+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
-      "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-      "channel": "Latent Space",
-      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-      "pub_date": "2026-12-08T04:26:52+00:00",
-      "transcript_path": "feeds/transcripts/5a7895dbcf6c39509937832e.txt",
-      "transcript_chars": 22320,
-      "transcript_source": "content_transcript_link",
-      "cached_at": "2026-12-08T07:21:23.647149+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-      "channel": "Lenny's Podcast",
-      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-      "pub_date": "2026-12-07T16:01:47+00:00",
-      "transcript_path": "feeds/transcripts/cac8a2f445e3fa9f491ae640.txt",
-      "transcript_chars": 4409,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-08T07:21:23.647149+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-      "link": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-      "channel": "Lenny's Podcast",
-      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-      "pub_date": "2026-12-07T13:02:54+00:00",
-      "transcript_path": "feeds/transcripts/ed525268806198364949f6af.txt",
-      "transcript_chars": 5575,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-08T07:21:23.647149+00:00",
-      "last_seen_at": "2026-12-10T10:04:25.772774+00:00",
-      "expires_at": "2026-12-24T10:04:25.772774+00:00"
     }
   ]
 }
