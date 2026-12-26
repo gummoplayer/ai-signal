@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:00:27.218666+00:00",
+  "generated_at": "2026-12-26T01:56:15.706169+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 77040,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-25T02:00:27.218666+00:00",
-      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
-      "expires_at": "2027-01-08T02:00:27.218666+00:00"
+      "last_seen_at": "2026-12-26T01:56:15.706169+00:00",
+      "expires_at": "2027-01-09T01:56:15.706169+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea",
@@ -25,8 +25,8 @@
       "transcript_chars": 17978,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-24T02:05:16.415666+00:00",
-      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
-      "expires_at": "2027-01-08T02:00:27.218666+00:00"
+      "last_seen_at": "2026-12-26T01:56:15.706169+00:00",
+      "expires_at": "2027-01-09T01:56:15.706169+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
@@ -38,8 +38,8 @@
       "transcript_chars": 4796,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-24T02:05:16.415666+00:00",
-      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
-      "expires_at": "2027-01-08T02:00:27.218666+00:00"
+      "last_seen_at": "2026-12-26T01:56:15.706169+00:00",
+      "expires_at": "2027-01-09T01:56:15.706169+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_424edfb1-ba8c-4008-9309-24206e45a4ac",
@@ -51,8 +51,8 @@
       "transcript_chars": 71093,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-24T02:05:16.415666+00:00",
-      "last_seen_at": "2026-12-25T02:00:27.218666+00:00",
-      "expires_at": "2027-01-08T02:00:27.218666+00:00"
+      "last_seen_at": "2026-12-26T01:56:15.706169+00:00",
+      "expires_at": "2027-01-09T01:56:15.706169+00:00"
     },
     {
       "guid": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -456,45 +456,6 @@
       "cached_at": "2026-12-10T10:04:25.772774+00:00",
       "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
       "expires_at": "2026-12-26T11:38:38.292938+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
-      "link": "https://latent.space/p/apify/",
-      "channel": "Latent Space",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "pub_date": "2026-12-08T16:00:00+00:00",
-      "transcript_path": "feeds/transcripts/17d61375707ae4c09607e354.txt",
-      "transcript_chars": 11408,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-09T06:17:47.543147+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e",
-      "link": "https://latent.space/p/time-travel/",
-      "channel": "Latent Space",
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "pub_date": "2026-12-08T15:00:00+00:00",
-      "transcript_path": "feeds/transcripts/ad576874af408a7321dedbf7.txt",
-      "transcript_chars": 16523,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-09T06:17:47.543147+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "link": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "channel": "Lenny's Podcast",
-      "title": "The management training you never got",
-      "pub_date": "2026-12-08T14:31:17+00:00",
-      "transcript_path": "feeds/transcripts/42355391ec08b46a694961ed.txt",
-      "transcript_chars": 16537,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-09T06:17:47.543147+00:00",
-      "last_seen_at": "2026-12-11T11:16:24.309354+00:00",
-      "expires_at": "2026-12-25T11:16:24.309354+00:00"
     }
   ]
 }
