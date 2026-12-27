@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-26T01:56:15.706169+00:00",
+  "generated_at": "2026-12-27T01:07:16.541220+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
+      "link": "https://latent.space/p/goodfire-2/",
+      "channel": "Latent Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "pub_date": "2026-12-26T23:44:20+00:00",
+      "transcript_path": "feeds/transcripts/5d9365e5597c50ee3e0623fb.txt",
+      "transcript_chars": 95082,
+      "transcript_source": "episode_transcript_link",
+      "cached_at": "2026-12-27T01:07:16.541220+00:00",
+      "last_seen_at": "2026-12-27T01:07:16.541220+00:00",
+      "expires_at": "2027-01-10T01:07:16.541220+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
       "link": "https://latent.space/p/ainews-agent-oversight/",
@@ -12,8 +25,8 @@
       "transcript_chars": 77040,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-25T02:00:27.218666+00:00",
-      "last_seen_at": "2026-12-26T01:56:15.706169+00:00",
-      "expires_at": "2027-01-09T01:56:15.706169+00:00"
+      "last_seen_at": "2026-12-27T01:07:16.541220+00:00",
+      "expires_at": "2027-01-10T01:07:16.541220+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_ce6a9ef5-b132-4827-81b2-0a6c89ad89ea",
@@ -404,58 +417,6 @@
       "cached_at": "2026-12-11T11:16:24.309354+00:00",
       "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
       "expires_at": "2026-12-27T09:22:13.261486+00:00"
-    },
-    {
-      "guid": "d67cd8d5-5c79-4631-a87e-53b00878e486",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/Bitcoin-Pays-No-Dividend--Whats-It-Worth-e3tt6lv",
-      "channel": "The Acquirers Podcast",
-      "title": "Bitcoin Pays No Dividend. What’s It Worth?",
-      "pub_date": "2026-12-10T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/1b4eb7723784570453f32ec3.txt",
-      "transcript_chars": 138250,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_584efce5-2eeb-41b8-a452-ec9c6748f95d",
-      "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-      "channel": "Latent Space",
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "pub_date": "2026-12-10T04:44:23+00:00",
-      "transcript_path": "feeds/transcripts/67d8542467fa65a51b13fe97.txt",
-      "transcript_chars": 63492,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "link": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "channel": "Lenny's Podcast",
-      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
-      "pub_date": "2026-12-09T13:02:44+00:00",
-      "transcript_path": "feeds/transcripts/87bc78a4adde76942081364c.txt",
-      "transcript_chars": 5522,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57",
-      "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "channel": "Latent Space",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "pub_date": "2026-12-09T12:07:44+00:00",
-      "transcript_path": "feeds/transcripts/9204cd9f99c341f82f565b57.txt",
-      "transcript_chars": 65918,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-10T10:04:25.772774+00:00",
-      "last_seen_at": "2026-12-12T11:38:38.292938+00:00",
-      "expires_at": "2026-12-26T11:38:38.292938+00:00"
     }
   ]
 }
