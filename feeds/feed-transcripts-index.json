@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:07:16.541220+00:00",
+  "generated_at": "2026-12-28T01:50:56.053876+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 95082,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-27T01:07:16.541220+00:00",
-      "last_seen_at": "2026-12-27T01:07:16.541220+00:00",
-      "expires_at": "2027-01-10T01:07:16.541220+00:00"
+      "last_seen_at": "2026-12-28T01:50:56.053876+00:00",
+      "expires_at": "2027-01-11T01:50:56.053876+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
@@ -391,32 +391,6 @@
       "cached_at": "2026-12-12T11:38:38.292938+00:00",
       "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
       "expires_at": "2026-12-28T09:46:27.614198+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
-      "link": "https://latent.space/p/lovable/",
-      "channel": "Latent Space",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "pub_date": "2026-12-10T21:51:50+00:00",
-      "transcript_path": "feeds/transcripts/cb5b8f401308baa20943960a.txt",
-      "transcript_chars": 9176,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-11T11:16:24.309354+00:00",
-      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
-      "expires_at": "2026-12-27T09:22:13.261486+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_69899305-9f8b-4a02-8bf4-68532de5a93b",
-      "link": "https://latent.space/p/decision-models-security/",
-      "channel": "Latent Space",
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "pub_date": "2026-12-10T14:00:00+00:00",
-      "transcript_path": "feeds/transcripts/1b1b801fd1606c4700bf8701.txt",
-      "transcript_chars": 18671,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-11T11:16:24.309354+00:00",
-      "last_seen_at": "2026-12-13T09:22:13.261486+00:00",
-      "expires_at": "2026-12-27T09:22:13.261486+00:00"
     }
   ]
 }
