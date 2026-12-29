@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-28T01:50:56.053876+00:00",
+  "generated_at": "2026-12-29T04:04:46.122173+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "link": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "channel": "Lenny's Podcast",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "pub_date": "2026-12-28T16:01:03+00:00",
+      "transcript_path": "feeds/transcripts/0082b54f99ebca05dc9160cd.txt",
+      "transcript_chars": 9432,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-29T04:04:46.122173+00:00",
+      "last_seen_at": "2026-12-29T04:04:46.122173+00:00",
+      "expires_at": "2027-01-12T04:04:46.122173+00:00"
+    },
+    {
+      "guid": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "channel": "Lenny's Podcast",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "pub_date": "2026-12-28T13:02:52+00:00",
+      "transcript_path": "feeds/transcripts/fae560df482de681dc0c4ff3.txt",
+      "transcript_chars": 4711,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-29T04:04:46.122173+00:00",
+      "last_seen_at": "2026-12-29T04:04:46.122173+00:00",
+      "expires_at": "2027-01-12T04:04:46.122173+00:00"
+    },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
       "link": "https://latent.space/p/goodfire-2/",
@@ -12,8 +38,8 @@
       "transcript_chars": 95082,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-27T01:07:16.541220+00:00",
-      "last_seen_at": "2026-12-28T01:50:56.053876+00:00",
-      "expires_at": "2027-01-11T01:50:56.053876+00:00"
+      "last_seen_at": "2026-12-29T04:04:46.122173+00:00",
+      "expires_at": "2027-01-12T04:04:46.122173+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_63d76fc3-4530-476a-b1a7-29f2bae2e401",
@@ -339,58 +365,6 @@
       "cached_at": "2026-12-14T09:46:27.614198+00:00",
       "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
       "expires_at": "2026-12-30T09:39:59.696112+00:00"
-    },
-    {
-      "guid": "37d07ff9-7bf4-41f2-aa53-6612d73795ae",
-      "link": "https://podcasters.spotify.com/pod/show/acquirers/episodes/OpenAIs-Trillion-Dollar-Problem--Who-Will-Fund-the-Next-Round-e3u1t2n",
-      "channel": "The Acquirers Podcast",
-      "title": "OpenAI’s Trillion-Dollar Problem — Who Will Fund the Next Round?",
-      "pub_date": "2026-12-12T08:00:00+00:00",
-      "transcript_path": "feeds/transcripts/c56cb479670c6b7272cc25a2.txt",
-      "transcript_chars": 137788,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
-      "expires_at": "2026-12-28T09:46:27.614198+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_a31d579b-d44b-4d9c-bc4e-493469d27fff",
-      "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-      "channel": "Latent Space",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "pub_date": "2026-12-12T04:30:34+00:00",
-      "transcript_path": "feeds/transcripts/e40da45e163a53c16890d777.txt",
-      "transcript_chars": 74598,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
-      "expires_at": "2026-12-28T09:46:27.614198+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_5629d44f-5edf-49cf-830d-7ceb70d30457",
-      "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "channel": "Latent Space",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "pub_date": "2026-12-12T01:57:00+00:00",
-      "transcript_path": "feeds/transcripts/b0880752a357d0be96540171.txt",
-      "transcript_chars": 65876,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
-      "expires_at": "2026-12-28T09:46:27.614198+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "link": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "channel": "Lenny's Podcast",
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-      "pub_date": "2026-12-11T19:15:38+00:00",
-      "transcript_path": "feeds/transcripts/86e7294dc66b9be0a3e5c1c6.txt",
-      "transcript_chars": 5596,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-12T11:38:38.292938+00:00",
-      "last_seen_at": "2026-12-14T09:46:27.614198+00:00",
-      "expires_at": "2026-12-28T09:46:27.614198+00:00"
     }
   ]
 }
