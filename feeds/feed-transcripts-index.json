@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T04:04:46.122173+00:00",
+  "generated_at": "2026-12-30T02:20:45.778653+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
+      "link": "https://latent.space/p/dailygram/",
+      "channel": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "pub_date": "2026-12-29T21:57:06+00:00",
+      "transcript_path": "feeds/transcripts/cfdeadadb8481a8a16cc67b2.txt",
+      "transcript_chars": 87846,
+      "transcript_source": "episode_transcript_link",
+      "cached_at": "2026-12-30T02:20:45.778653+00:00",
+      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
+      "expires_at": "2027-01-13T02:20:45.778653+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+      "link": "https://latent.space/p/ainews-declaude/",
+      "channel": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "pub_date": "2026-12-29T06:27:20+00:00",
+      "transcript_path": "feeds/transcripts/260ca064ee545076cc18c832.txt",
+      "transcript_chars": 51761,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-30T02:20:45.778653+00:00",
+      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
+      "expires_at": "2027-01-13T02:20:45.778653+00:00"
+    },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
       "link": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
@@ -12,8 +38,8 @@
       "transcript_chars": 9432,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-29T04:04:46.122173+00:00",
-      "last_seen_at": "2026-12-29T04:04:46.122173+00:00",
-      "expires_at": "2027-01-12T04:04:46.122173+00:00"
+      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
+      "expires_at": "2027-01-13T02:20:45.778653+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
@@ -25,8 +51,8 @@
       "transcript_chars": 4711,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-29T04:04:46.122173+00:00",
-      "last_seen_at": "2026-12-29T04:04:46.122173+00:00",
-      "expires_at": "2027-01-12T04:04:46.122173+00:00"
+      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
+      "expires_at": "2027-01-13T02:20:45.778653+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
