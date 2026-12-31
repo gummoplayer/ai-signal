@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-30T02:20:45.778653+00:00",
+  "generated_at": "2026-12-31T02:03:18.678142+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
+      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "channel": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "pub_date": "2026-12-30T22:45:31+00:00",
+      "transcript_path": "feeds/transcripts/68622a6d7387aedbee7fea18.txt",
+      "transcript_chars": 129802,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-31T02:03:18.678142+00:00",
+      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
+      "expires_at": "2027-01-14T02:03:18.678142+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_2358d110-5bb0-4898-9987-b7b67860c1e8",
+      "link": "https://latent.space/p/ainews-gemini-4-breach/",
+      "channel": "Latent Space",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "pub_date": "2026-12-30T10:40:07+00:00",
+      "transcript_path": "feeds/transcripts/0a6d90a30ed23a6cf829a488.txt",
+      "transcript_chars": 68403,
+      "transcript_source": "episode_page",
+      "cached_at": "2026-12-31T02:03:18.678142+00:00",
+      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
+      "expires_at": "2027-01-14T02:03:18.678142+00:00"
+    },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
       "link": "https://latent.space/p/dailygram/",
@@ -12,8 +38,8 @@
       "transcript_chars": 87846,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-30T02:20:45.778653+00:00",
-      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
-      "expires_at": "2027-01-13T02:20:45.778653+00:00"
+      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
+      "expires_at": "2027-01-14T02:03:18.678142+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
@@ -25,8 +51,8 @@
       "transcript_chars": 51761,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-30T02:20:45.778653+00:00",
-      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
-      "expires_at": "2027-01-13T02:20:45.778653+00:00"
+      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
+      "expires_at": "2027-01-14T02:03:18.678142+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
@@ -38,8 +64,8 @@
       "transcript_chars": 9432,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-29T04:04:46.122173+00:00",
-      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
-      "expires_at": "2027-01-13T02:20:45.778653+00:00"
+      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
+      "expires_at": "2027-01-14T02:03:18.678142+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
@@ -51,8 +77,8 @@
       "transcript_chars": 4711,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-29T04:04:46.122173+00:00",
-      "last_seen_at": "2026-12-30T02:20:45.778653+00:00",
-      "expires_at": "2027-01-13T02:20:45.778653+00:00"
+      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
+      "expires_at": "2027-01-14T02:03:18.678142+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
@@ -365,32 +391,6 @@
       "cached_at": "2026-12-15T16:00:37.225914+00:00",
       "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
       "expires_at": "2027-01-01T01:06:14.671156+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "link": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "channel": "Lenny's Podcast",
-      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "pub_date": "2026-12-14T16:01:57+00:00",
-      "transcript_path": "feeds/transcripts/f8250ae6d7f39987fdc34e57.txt",
-      "transcript_chars": 7826,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-17T02:00:00.261840+00:00",
-      "expires_at": "2026-12-31T02:00:00.261840+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "link": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "channel": "Lenny's Podcast",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "pub_date": "2026-12-13T13:31:59+00:00",
-      "transcript_path": "feeds/transcripts/d83feee8a2731047661451b5.txt",
-      "transcript_chars": 7232,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-14T09:46:27.614198+00:00",
-      "last_seen_at": "2026-12-16T09:39:59.696112+00:00",
-      "expires_at": "2026-12-30T09:39:59.696112+00:00"
     }
   ]
 }
