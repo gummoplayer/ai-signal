@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-31T02:03:18.678142+00:00",
+  "generated_at": "2027-01-01T02:20:14.573893+00:00",
   "retention_days": 14,
   "transcripts": [
+    {
+      "guid": "urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f",
+      "link": "https://latent.space/p/ainews-grok-5/",
+      "channel": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "pub_date": "2027-01-01T02:03:22+00:00",
+      "transcript_path": "feeds/transcripts/722ff3dc64e6de6209c56022.txt",
+      "transcript_chars": 74709,
+      "transcript_source": "episode_page",
+      "cached_at": "2027-01-01T02:20:14.573893+00:00",
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+    },
+    {
+      "guid": "https://lexfridman.com/?p=7858",
+      "link": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "channel": "Lex Fridman",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "pub_date": "2026-12-31T23:31:18+00:00",
+      "transcript_path": "feeds/transcripts/e6d0a53c426c58eefe0dfd9a.txt",
+      "transcript_chars": 150542,
+      "transcript_source": "description_transcript_link",
+      "cached_at": "2027-01-01T02:20:14.573893+00:00",
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
+      "link": "https://latent.space/p/2026-recap/",
+      "channel": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "pub_date": "2026-12-31T21:37:40+00:00",
+      "transcript_path": "feeds/transcripts/2385c65c5f0971569faa5a32.txt",
+      "transcript_chars": 15016,
+      "transcript_source": "episode_page",
+      "cached_at": "2027-01-01T02:20:14.573893+00:00",
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+    },
+    {
+      "guid": "urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
+      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "channel": "Latent Space",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "pub_date": "2026-12-31T06:33:49+00:00",
+      "transcript_path": "feeds/transcripts/34c7d3fdfac7b28d67c8018d.txt",
+      "transcript_chars": 64608,
+      "transcript_source": "episode_page",
+      "cached_at": "2027-01-01T02:20:14.573893+00:00",
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+    },
     {
       "guid": "urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
       "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
@@ -12,8 +64,8 @@
       "transcript_chars": 129802,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-31T02:03:18.678142+00:00",
-      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
-      "expires_at": "2027-01-14T02:03:18.678142+00:00"
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_2358d110-5bb0-4898-9987-b7b67860c1e8",
@@ -25,8 +77,8 @@
       "transcript_chars": 68403,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-31T02:03:18.678142+00:00",
-      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
-      "expires_at": "2027-01-14T02:03:18.678142+00:00"
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
@@ -38,8 +90,8 @@
       "transcript_chars": 87846,
       "transcript_source": "episode_transcript_link",
       "cached_at": "2026-12-30T02:20:45.778653+00:00",
-      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
-      "expires_at": "2027-01-14T02:03:18.678142+00:00"
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
@@ -51,8 +103,8 @@
       "transcript_chars": 51761,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-30T02:20:45.778653+00:00",
-      "last_seen_at": "2026-12-31T02:03:18.678142+00:00",
-      "expires_at": "2027-01-14T02:03:18.678142+00:00"
+      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
+      "expires_at": "2027-01-15T02:20:14.573893+00:00"
     },
     {
       "guid": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
@@ -352,45 +404,6 @@
       "cached_at": "2026-12-16T09:39:59.696112+00:00",
       "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
       "expires_at": "2027-01-02T00:58:11.295754+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
-      "link": "https://latent.space/p/harbor/",
-      "channel": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "pub_date": "2026-12-15T21:51:03+00:00",
-      "transcript_path": "feeds/transcripts/7dddf872f6b23ae6274391be.txt",
-      "transcript_chars": 10976,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-16T09:39:59.696112+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
-    },
-    {
-      "guid": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "link": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "channel": "Lenny's Podcast",
-      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-      "pub_date": "2026-12-15T13:31:52+00:00",
-      "transcript_path": "feeds/transcripts/a2fa0219ea81e4b411d7d72f.txt",
-      "transcript_chars": 6142,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_0e995492-33e0-404a-86df-4f14a17de875",
-      "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-      "channel": "Latent Space",
-      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "pub_date": "2026-12-15T07:03:53+00:00",
-      "transcript_path": "feeds/transcripts/407a2d915e7fa6ca2e427933.txt",
-      "transcript_chars": 67273,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-15T16:00:37.225914+00:00",
-      "last_seen_at": "2026-12-18T01:06:14.671156+00:00",
-      "expires_at": "2027-01-01T01:06:14.671156+00:00"
     }
   ]
 }
