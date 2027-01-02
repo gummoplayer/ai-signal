@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:20:14.573893+00:00",
+  "generated_at": "2027-01-02T02:20:58.211747+00:00",
   "retention_days": 14,
   "transcripts": [
     {
@@ -12,8 +12,8 @@
       "transcript_chars": 74709,
       "transcript_source": "episode_page",
       "cached_at": "2027-01-01T02:20:14.573893+00:00",
-      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
-      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+      "last_seen_at": "2027-01-02T02:20:58.211747+00:00",
+      "expires_at": "2027-01-16T02:20:58.211747+00:00"
     },
     {
       "guid": "https://lexfridman.com/?p=7858",
@@ -25,8 +25,8 @@
       "transcript_chars": 150542,
       "transcript_source": "description_transcript_link",
       "cached_at": "2027-01-01T02:20:14.573893+00:00",
-      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
-      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+      "last_seen_at": "2027-01-02T02:20:58.211747+00:00",
+      "expires_at": "2027-01-16T02:20:58.211747+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
@@ -38,8 +38,8 @@
       "transcript_chars": 15016,
       "transcript_source": "episode_page",
       "cached_at": "2027-01-01T02:20:14.573893+00:00",
-      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
-      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+      "last_seen_at": "2027-01-02T02:20:58.211747+00:00",
+      "expires_at": "2027-01-16T02:20:58.211747+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_1e406239-0572-45de-b54d-de140114b2f0",
@@ -51,8 +51,8 @@
       "transcript_chars": 64608,
       "transcript_source": "episode_page",
       "cached_at": "2027-01-01T02:20:14.573893+00:00",
-      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
-      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+      "last_seen_at": "2027-01-02T02:20:58.211747+00:00",
+      "expires_at": "2027-01-16T02:20:58.211747+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
@@ -64,8 +64,8 @@
       "transcript_chars": 129802,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-31T02:03:18.678142+00:00",
-      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
-      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+      "last_seen_at": "2027-01-02T02:20:58.211747+00:00",
+      "expires_at": "2027-01-16T02:20:58.211747+00:00"
     },
     {
       "guid": "urn:latent-space:post:post_2358d110-5bb0-4898-9987-b7b67860c1e8",
@@ -77,8 +77,8 @@
       "transcript_chars": 68403,
       "transcript_source": "episode_page",
       "cached_at": "2026-12-31T02:03:18.678142+00:00",
-      "last_seen_at": "2027-01-01T02:20:14.573893+00:00",
-      "expires_at": "2027-01-15T02:20:14.573893+00:00"
+      "last_seen_at": "2027-01-02T02:20:58.211747+00:00",
+      "expires_at": "2027-01-16T02:20:58.211747+00:00"
     },
     {
       "guid": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
@@ -391,19 +391,6 @@
       "cached_at": "2026-12-18T01:06:14.671156+00:00",
       "last_seen_at": "2026-12-20T00:18:03.585110+00:00",
       "expires_at": "2027-01-03T00:18:03.585110+00:00"
-    },
-    {
-      "guid": "urn:latent-space:post:post_f58d054c-a12a-475e-bd66-05e99bd712af",
-      "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "channel": "Latent Space",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "pub_date": "2026-12-16T05:10:37+00:00",
-      "transcript_path": "feeds/transcripts/8455a1087d92d906d7d27017.txt",
-      "transcript_chars": 57448,
-      "transcript_source": "episode_page",
-      "cached_at": "2026-12-16T09:39:59.696112+00:00",
-      "last_seen_at": "2026-12-19T00:58:11.295754+00:00",
-      "expires_at": "2027-01-02T00:58:11.295754+00:00"
     }
   ]
 }
